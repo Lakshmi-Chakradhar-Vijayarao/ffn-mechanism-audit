@@ -1,0 +1,306 @@
+{
+  "config": {
+    "layer": 8,
+    "component": "ffn",
+    "alpha": 40.0,
+    "corruption_fractions": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9
+    ],
+    "seeds_per_fraction": [
+      0,
+      1,
+      2
+    ],
+    "n_test_pool": 268
+  },
+  "n_directions": 30,
+  "spearman_rho": -0.12402582943665107,
+  "spearman_p": 0.5137686933445337,
+  "bootstrap_ci_95": [
+    -0.47331093165972576,
+    0.277651193303367
+  ],
+  "n_bootstrap": 10000,
+  "directions": [
+    {
+      "frac": 0.0,
+      "seed": 0,
+      "n_flip": 0,
+      "held_out_auroc": 0.3929824561403509,
+      "flip_rate": 0.21578947368421053,
+      "n_valid": 190,
+      "flips": 41
+    },
+    {
+      "frac": 0.0,
+      "seed": 1,
+      "n_flip": 0,
+      "held_out_auroc": 0.3929824561403509,
+      "flip_rate": 0.21578947368421053,
+      "n_valid": 190,
+      "flips": 41
+    },
+    {
+      "frac": 0.0,
+      "seed": 2,
+      "n_flip": 0,
+      "held_out_auroc": 0.3929824561403509,
+      "flip_rate": 0.21578947368421053,
+      "n_valid": 190,
+      "flips": 41
+    },
+    {
+      "frac": 0.1,
+      "seed": 0,
+      "n_flip": 5,
+      "held_out_auroc": 0.25684210526315787,
+      "flip_rate": 0.2635135135135135,
+      "n_valid": 148,
+      "flips": 39
+    },
+    {
+      "frac": 0.1,
+      "seed": 1,
+      "n_flip": 5,
+      "held_out_auroc": 0.34456140350877196,
+      "flip_rate": 0.2857142857142857,
+      "n_valid": 140,
+      "flips": 40
+    },
+    {
+      "frac": 0.1,
+      "seed": 2,
+      "n_flip": 5,
+      "held_out_auroc": 0.26666666666666666,
+      "flip_rate": 0.2537313432835821,
+      "n_valid": 201,
+      "flips": 51
+    },
+    {
+      "frac": 0.2,
+      "seed": 0,
+      "n_flip": 9,
+      "held_out_auroc": 0.4856140350877193,
+      "flip_rate": 0.20610687022900764,
+      "n_valid": 131,
+      "flips": 27
+    },
+    {
+      "frac": 0.2,
+      "seed": 1,
+      "n_flip": 9,
+      "held_out_auroc": 0.3291228070175439,
+      "flip_rate": 0.18932038834951456,
+      "n_valid": 206,
+      "flips": 39
+    },
+    {
+      "frac": 0.2,
+      "seed": 2,
+      "n_flip": 9,
+      "held_out_auroc": 0.6568421052631579,
+      "flip_rate": 0.1746987951807229,
+      "n_valid": 166,
+      "flips": 29
+    },
+    {
+      "frac": 0.3,
+      "seed": 0,
+      "n_flip": 14,
+      "held_out_auroc": 0.37964912280701757,
+      "flip_rate": 0.29081632653061223,
+      "n_valid": 196,
+      "flips": 57
+    },
+    {
+      "frac": 0.3,
+      "seed": 1,
+      "n_flip": 14,
+      "held_out_auroc": 0.3410526315789474,
+      "flip_rate": 0.19375,
+      "n_valid": 160,
+      "flips": 31
+    },
+    {
+      "frac": 0.3,
+      "seed": 2,
+      "n_flip": 14,
+      "held_out_auroc": 0.6589473684210526,
+      "flip_rate": 0.2222222222222222,
+      "n_valid": 189,
+      "flips": 42
+    },
+    {
+      "frac": 0.4,
+      "seed": 0,
+      "n_flip": 19,
+      "held_out_auroc": 0.5108771929824562,
+      "flip_rate": 0.14814814814814814,
+      "n_valid": 189,
+      "flips": 28
+    },
+    {
+      "frac": 0.4,
+      "seed": 1,
+      "n_flip": 19,
+      "held_out_auroc": 0.42175438596491227,
+      "flip_rate": 0.2205128205128205,
+      "n_valid": 195,
+      "flips": 43
+    },
+    {
+      "frac": 0.4,
+      "seed": 2,
+      "n_flip": 19,
+      "held_out_auroc": 0.6070175438596491,
+      "flip_rate": 0.27717391304347827,
+      "n_valid": 184,
+      "flips": 51
+    },
+    {
+      "frac": 0.5,
+      "seed": 0,
+      "n_flip": 24,
+      "held_out_auroc": 0.6771929824561403,
+      "flip_rate": 0.15311004784688995,
+      "n_valid": 209,
+      "flips": 32
+    },
+    {
+      "frac": 0.5,
+      "seed": 1,
+      "n_flip": 24,
+      "held_out_auroc": 0.600701754385965,
+      "flip_rate": 0.22105263157894736,
+      "n_valid": 190,
+      "flips": 42
+    },
+    {
+      "frac": 0.5,
+      "seed": 2,
+      "n_flip": 24,
+      "held_out_auroc": 0.4224561403508772,
+      "flip_rate": 0.36666666666666664,
+      "n_valid": 150,
+      "flips": 55
+    },
+    {
+      "frac": 0.6,
+      "seed": 0,
+      "n_flip": 28,
+      "held_out_auroc": 0.5052631578947369,
+      "flip_rate": 0.17777777777777778,
+      "n_valid": 180,
+      "flips": 32
+    },
+    {
+      "frac": 0.6,
+      "seed": 1,
+      "n_flip": 28,
+      "held_out_auroc": 0.7298245614035088,
+      "flip_rate": 0.24203821656050956,
+      "n_valid": 157,
+      "flips": 38
+    },
+    {
+      "frac": 0.6,
+      "seed": 2,
+      "n_flip": 28,
+      "held_out_auroc": 0.8778947368421053,
+      "flip_rate": 0.24404761904761904,
+      "n_valid": 168,
+      "flips": 41
+    },
+    {
+      "frac": 0.7,
+      "seed": 0,
+      "n_flip": 33,
+      "held_out_auroc": 0.5894736842105263,
+      "flip_rate": 0.20398009950248755,
+      "n_valid": 201,
+      "flips": 41
+    },
+    {
+      "frac": 0.7,
+      "seed": 1,
+      "n_flip": 33,
+      "held_out_auroc": 0.5557894736842105,
+      "flip_rate": 0.2147239263803681,
+      "n_valid": 163,
+      "flips": 35
+    },
+    {
+      "frac": 0.7,
+      "seed": 2,
+      "n_flip": 33,
+      "held_out_auroc": 0.6484210526315789,
+      "flip_rate": 0.21739130434782608,
+      "n_valid": 138,
+      "flips": 30
+    },
+    {
+      "frac": 0.8,
+      "seed": 0,
+      "n_flip": 38,
+      "held_out_auroc": 0.2968421052631579,
+      "flip_rate": 0.20918367346938777,
+      "n_valid": 196,
+      "flips": 41
+    },
+    {
+      "frac": 0.8,
+      "seed": 1,
+      "n_flip": 38,
+      "held_out_auroc": 0.3157894736842105,
+      "flip_rate": 0.14977973568281938,
+      "n_valid": 227,
+      "flips": 34
+    },
+    {
+      "frac": 0.8,
+      "seed": 2,
+      "n_flip": 38,
+      "held_out_auroc": 0.4049122807017544,
+      "flip_rate": 0.17435897435897435,
+      "n_valid": 195,
+      "flips": 34
+    },
+    {
+      "frac": 0.9,
+      "seed": 0,
+      "n_flip": 42,
+      "held_out_auroc": 0.6175438596491228,
+      "flip_rate": 0.2,
+      "n_valid": 200,
+      "flips": 40
+    },
+    {
+      "frac": 0.9,
+      "seed": 1,
+      "n_flip": 42,
+      "held_out_auroc": 0.7129824561403508,
+      "flip_rate": 0.15873015873015872,
+      "n_valid": 189,
+      "flips": 30
+    },
+    {
+      "frac": 0.9,
+      "seed": 2,
+      "n_flip": 42,
+      "held_out_auroc": 0.5978947368421053,
+      "flip_rate": 0.14925373134328357,
+      "n_valid": 201,
+      "flips": 30
+    }
+  ],
+  "elapsed_seconds": 6782.831802845001
+}

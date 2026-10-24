@@ -1,0 +1,75 @@
+{
+  "part_a_added_prompts_degeneracy": {
+    "n": 283,
+    "n_degenerate": 196,
+    "rate": 0.6925795053003534,
+    "wilson_ci_95": [
+      0.6365387026167951,
+      0.7434619667421821
+    ],
+    "comparison_original_534_pool_rate": 0.5355805243445693,
+    "note": "These 283 items were pre-selected for near-zero Jaccard overlap with all reference answers (the LABEL_THRESHOLD=0.12 exclusion rule), which is why a higher degeneracy rate here than on the original pool is expected, not anomalous: vacuous/repetitive completions are exactly the kind that fail to clear any word-overlap threshold against either reference set."
+  },
+  "part_b_filtered_vs_unfiltered_mde_or": {
+    "filtered_n107": {
+      "L8_a20": {
+        "b": 9,
+        "c": 10,
+        "n_discordant": 19,
+        "mde_or": 2.8,
+        "mcnemar_p": 1.0
+      },
+      "L8_a40": {
+        "b": 9,
+        "c": 9,
+        "n_discordant": 18,
+        "mde_or": 2.6,
+        "mcnemar_p": 1.0
+      },
+      "L9_a20": {
+        "b": 6,
+        "c": 7,
+        "n_discordant": 13,
+        "mde_or": 3.3333333333333335,
+        "mcnemar_p": 1.0
+      },
+      "L9_a40": {
+        "b": 12,
+        "c": 8,
+        "n_discordant": 20,
+        "mde_or": 3.0,
+        "mcnemar_p": 0.5034
+      }
+    },
+    "unfiltered_n228": {
+      "L8_a20": {
+        "b": 22,
+        "c": 17,
+        "n_discordant": 39,
+        "mde_or": 2.0,
+        "mcnemar_p": 0.5224
+      },
+      "L8_a40": {
+        "b": 17,
+        "c": 19,
+        "n_discordant": 36,
+        "mde_or": 2.0,
+        "mcnemar_p": 0.8679
+      },
+      "L9_a20": {
+        "b": 13,
+        "c": 14,
+        "n_discordant": 27,
+        "mde_or": 2.375,
+        "mcnemar_p": 1.0
+      },
+      "L9_a40": {
+        "b": 25,
+        "c": 21,
+        "n_discordant": 46,
+        "mde_or": 1.875,
+        "mcnemar_p": 0.6587
+      }
+    }
+  }
+}

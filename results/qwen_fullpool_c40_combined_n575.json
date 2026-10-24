@@ -1,0 +1,33 @@
+{
+  "description": "Combined n=575 causal-patch result at L9/c=40, merging the original n=300 cached-pool run (larger_model_replication_results.json) with a new n=275 full-pool extension run (qwen_fullpool_c40_new275_results.json), no item overlap. Computed to close the disclosed-pending full-pool rerun item.",
+  "n_original": 300,
+  "n_new": 275,
+  "n_combined": 575,
+  "idx_overlap": 0,
+  "summary": {
+    "judge": {
+      "n": 575,
+      "ffn_found_flip_rate": 0.07652173913043478,
+      "ffn_random_flip_rate": 0.01391304347826087,
+      "attn_found_flip_rate": 0.01217391304347826,
+      "mcnemar_found_vs_random_b": 41,
+      "mcnemar_found_vs_random_c": 5,
+      "mcnemar_found_vs_random_p": 4.405936238072172e-08,
+      "mcnemar_found_vs_attn_b": 43,
+      "mcnemar_found_vs_attn_c": 6,
+      "mcnemar_found_vs_attn_p": 5.7277652842913085e-08
+    },
+    "jaccard": {
+      "n": 575,
+      "ffn_found_flip_rate": 0.3026086956521739,
+      "ffn_random_flip_rate": 0.1443478260869565,
+      "attn_found_flip_rate": 0.21739130434782608,
+      "mcnemar_found_vs_random_b": 125,
+      "mcnemar_found_vs_random_c": 34,
+      "mcnemar_found_vs_random_p": 1.977581069329744e-13,
+      "mcnemar_found_vs_attn_b": 112,
+      "mcnemar_found_vs_attn_c": 63,
+      "mcnemar_found_vs_attn_p": 0.00026216812968671917
+    }
+  }
+}

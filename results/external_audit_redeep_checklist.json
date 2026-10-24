@@ -1,0 +1,60 @@
+{
+  "study": "ReDeEP, Sun et al. 2024/2025, ICLR 2025, arXiv:2410.11414",
+  "code_repo": "https://github.com/Jeryi-Sun/ReDEeP-ICLR",
+  "scope_note": "Only Llama2-7B-chat has released raw generations in this repository (the llama2_13B and llama3_8B log directories contain only head/layer-selection config jsons, no response text). Items 1 and 2 are therefore reported for Llama2-7B-chat only. Item 3's code-tracing finding applies to the released reproduction pipeline generally (the same script structure and hyperparameter-hardcoding pattern is used for all three models per the paper's Appendix I).",
+  "item1_competence_ceiling": {
+    "n_responses": 450,
+    "response_level_hallucination_free_rate": {
+      "clean": 224,
+      "total": 450,
+      "pct": 49.8
+    },
+    "response_level_hallucinated_rate": {
+      "hallucinated": 226,
+      "total": 450,
+      "pct": 50.2
+    },
+    "chunk_level_hallucination_free_rate": {
+      "clean_chunks": 868,
+      "total_chunks": 1159,
+      "pct": 74.9
+    },
+    "interpretation": "Roughly half of baseline (unmitigated) Llama2-7B-chat RAGTruth-test responses are already hallucination-free (49.8%), and three-quarters of chunks are (74.9%). Both are far from a competence floor: unlike Paper 1's 3.3% GPT-2/TruthfulQA closed-book regime, there is no shortage of either class here for a mitigation flip-rate metric to be non-degenerate in the direction item 1 checks."
+  },
+  "item2_degeneracy_check": {
+    "overall": {
+      "degenerate": 46,
+      "total": 450,
+      "pct": 10.2
+    },
+    "hallucinated_class": {
+      "degenerate": 24,
+      "total": 226,
+      "pct": 10.6
+    },
+    "clean_class": {
+      "degenerate": 22,
+      "total": 224,
+      "pct": 9.8
+    },
+    "interpretation": "10.2% overall (10.6% hallucinated-labeled, 9.8% clean-labeled) -- real but roughly an order of magnitude below Paper 1's 51.9%-53.6% on GPT-2/TruthfulQA. Consistent with longer (median 125 words vs GPT-2's ~40-token budget), instruction-tuned, RAG-summarization completions being far less repetition-loop-prone than GPT-2's short greedy closed-book completions. Item 2 does not fire acutely for ReDeEP's baseline generations, though the near-balance across classes and the non-zero rate are both worth the one line it costs to report -- which ReDeEP's own paper does not."
+  },
+  "item3_direction_validity_gate": {
+    "paper_claim": "arXiv:2410.11414 Appendix I: 'For RAGTruth, we use the validation set to select the hyperparameters.'",
+    "reproduction": {
+      "stdout_tail": [
+        "1    0.251079",
+        "Name: proportion, dtype: float64",
+        "{'auc': np.float64(0.7472542667509481), 'pcc': np.float64(0.4207207418922968)}"
+      ],
+      "shipped_json_after_rerun": {
+        "auc": 0.7472542667509481,
+        "pcc": 0.4207207418922968
+      },
+      "matches_original_shipped_auc_0p7472542667509481": true
+    },
+    "traced_data_flow": "The released llama2_7B_response_chunk.json contains only split=='test' entries (450/450). chunk_level_reg.py's __main__ filters to split=='test' again (redundant), ranks each of 32 candidate attention heads and 32 candidate FFN layers by AUROC against hallucination_label computed on those same 1159 chunks (calculate_auc_pcc), then combines the top-i heads and top-j layers (i, j hardcoded per model+dataset, e.g. i=3, j=4, k=0.6, m=1 for Llama2-7B/RAGTruth, matching the paper's Appendix I numbers exactly) and reports the combined score's AUROC on the SAME 1159 chunks (calculate_auc_pcc_32_32). The file's only train/test split, inside a `linear_regression` function with test_size=0.2, random_state=42, is never called from __main__.",
+    "finding": "No validation-split artifact or script is included in the public release that would let an outside reader verify the paper's stated validation-set-based hyperparameter selection, or compute an MDE for it. The WHICH-heads/layers selection step in the code that reproducibly generates the published number is, as released, in-sample: the same 1159 labeled chunks rank the candidates and score the final combination. This is not the same claim as 'ReDeEP overfit its result' -- we did not re-run with a genuine held-out split ourselves to check whether the AUC would drop, because no held-out fold of this exact data is available to us either -- but it is a direct, checklist-item-3-relevant absence: a released, faithfully-reproducing pipeline whose reported discriminative number is not demonstrably computed on held-out data, and for which no MDE, attainable alpha, or false-accept rate is reported or computable from public artifacts.",
+    "same_selected_heads_reused_for_intervention": "AARF/truthful_answer_generate.py (the causal mitigation experiment, ReDeEP's closest analogue to this paper's causal patching) loads log/test_llama2_13B/token_hyperparameter_dolly.json's select_layers/select_heads directly and applies them on the Dolly dataset with no further held-out validity check specific to the intervention setting -- the same in-sample-selected heads are carried over from the RAGTruth-tuned detection analysis."
+  }
+}

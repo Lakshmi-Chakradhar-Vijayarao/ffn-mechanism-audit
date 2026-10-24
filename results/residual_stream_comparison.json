@@ -1,0 +1,76 @@
+{
+  "layers": [
+    8,
+    9
+  ],
+  "cells": {
+    "L8_jaccard": {
+      "residual_stream": {
+        "auroc_seed42": 0.5827973576994581,
+        "auroc_seedsweep_mean": 0.5760610735334836,
+        "auroc_seedsweep_sd": 0.021665579758618797
+      },
+      "ffn_sublayer": {
+        "auroc_seed42": 0.6053109713487073,
+        "auroc_seedsweep_mean": 0.6154529752251362,
+        "auroc_seedsweep_sd": 0.016574078942310822
+      },
+      "attn_sublayer": {
+        "auroc_seed42": 0.5620716480097043,
+        "auroc_seedsweep_mean": 0.5478374185268691,
+        "auroc_seedsweep_sd": 0.018963952354744164
+      }
+    },
+    "L8_judge": {
+      "residual_stream": {
+        "auroc_seed42": 0.6293535235876528,
+        "auroc_seedsweep_mean": 0.618213291917427,
+        "auroc_seedsweep_sd": 0.02826178315412317
+      },
+      "ffn_sublayer": {
+        "auroc_seed42": 0.6241739468064454,
+        "auroc_seedsweep_mean": 0.5771196531417847,
+        "auroc_seedsweep_sd": 0.02955516837698553
+      },
+      "attn_sublayer": {
+        "auroc_seed42": 0.6364434090467871,
+        "auroc_seedsweep_mean": 0.6208004918138873,
+        "auroc_seedsweep_sd": 0.02959376097957487
+      }
+    },
+    "L9_jaccard": {
+      "residual_stream": {
+        "auroc_seed42": 0.5806837809685799,
+        "auroc_seedsweep_mean": 0.5744933612858141,
+        "auroc_seedsweep_sd": 0.02453774402773594
+      },
+      "ffn_sublayer": {
+        "auroc_seed42": 0.5607267645003493,
+        "auroc_seedsweep_mean": 0.5668980657410704,
+        "auroc_seedsweep_sd": 0.009220108924620283
+      },
+      "attn_sublayer": {
+        "auroc_seed42": 0.528792373719394,
+        "auroc_seedsweep_mean": 0.5333693726953487,
+        "auroc_seedsweep_sd": 0.022802046716782716
+      }
+    },
+    "L9_judge": {
+      "residual_stream": {
+        "auroc_seed42": 0.5916909337992624,
+        "auroc_seedsweep_mean": 0.5873765611855304,
+        "auroc_seedsweep_sd": 0.036118321611382294
+      },
+      "ffn_sublayer": {
+        "auroc_seed42": 0.6160046592894584,
+        "auroc_seedsweep_mean": 0.502588494143532,
+        "auroc_seedsweep_sd": 0.04736406356672031
+      },
+      "attn_sublayer": {
+        "auroc_seed42": 0.6532052028732285,
+        "auroc_seedsweep_mean": 0.6421821005629974,
+        "auroc_seedsweep_sd": 0.014453807358356647
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "n_random": 1000,
+  "seed": 42,
+  "cells": {
+    "L5_ffn": {
+      "auroc_original_27pos": 0.6982527664531158,
+      "auroc_corrected_16pos": 0.6076611899427433,
+      "observed_gain": -0.09059157651037253,
+      "null_gain_mean": -0.07121882321189107,
+      "null_gain_sd": 0.08532975307154388,
+      "percentile_of_observed_in_null": 0.596
+    },
+    "L5_attn": {
+      "auroc_original_27pos": 0.7091322073383809,
+      "auroc_corrected_16pos": 0.6992282798108042,
+      "observed_gain": -0.009903927527576739,
+      "null_gain_mean": -0.05918572986763159,
+      "null_gain_sd": 0.08872868717588596,
+      "percentile_of_observed_in_null": 0.309
+    },
+    "L8_ffn": {
+      "auroc_original_27pos": 0.6241739468064454,
+      "auroc_corrected_16pos": 0.5880445606173762,
+      "observed_gain": -0.036129386189069246,
+      "null_gain_mean": -0.04270449198941783,
+      "null_gain_sd": 0.09292015916377275,
+      "percentile_of_observed_in_null": 0.469
+    },
+    "L8_attn": {
+      "auroc_original_27pos": 0.6364434090467871,
+      "auroc_corrected_16pos": 0.6124097585262633,
+      "observed_gain": -0.024033650520523753,
+      "null_gain_mean": -0.025854101105537423,
+      "null_gain_sd": 0.08507647812903026,
+      "percentile_of_observed_in_null": 0.495
+    },
+    "L9_ffn": {
+      "auroc_original_27pos": 0.6160046592894584,
+      "auroc_corrected_16pos": 0.4986183719193427,
+      "observed_gain": -0.11738628737011564,
+      "null_gain_mean": -0.0996532714378278,
+      "null_gain_sd": 0.0977059277186103,
+      "percentile_of_observed_in_null": 0.57
+    },
+    "L9_attn": {
+      "auroc_original_27pos": 0.6532052028732285,
+      "auroc_corrected_16pos": 0.5971994025392083,
+      "observed_gain": -0.05600580033402014,
+      "null_gain_mean": -0.05046595094392802,
+      "null_gain_sd": 0.07659743962591031,
+      "percentile_of_observed_in_null": 0.524
+    }
+  },
+  "summary": {
+    "gain_min": -0.11738628737011564,
+    "gain_max": -0.009903927527576739,
+    "percentile_min": 0.309,
+    "percentile_max": 0.596
+  }
+}

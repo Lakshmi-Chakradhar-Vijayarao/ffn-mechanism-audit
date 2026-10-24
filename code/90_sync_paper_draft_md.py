@@ -21,8 +21,9 @@ TEX = os.path.join(ROOT, "draft", "latex", "main.tex")
 OUT = os.path.join(ROOT, "draft", "paper_draft.md")
 
 DEANON_HEADER = (
-    "**Author names withheld for review**\n"
+    "**Lakshmi Chakradhar Vijayarao**\n"
     "Independent Researcher\n"
+    "`lakshmichakradhar.v@gmail.com`\n"
 )
 ANON_HEADER = "**Anonymous Author(s)**\nPaper under double-blind review\n"
 

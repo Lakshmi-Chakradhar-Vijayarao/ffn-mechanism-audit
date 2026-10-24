@@ -1,0 +1,111 @@
+{
+  "n_neg_ample": 100,
+  "n_mc": 50000,
+  "beta": 0.8,
+  "n_pos_grid": [
+    3,
+    5,
+    8,
+    10,
+    15,
+    20
+  ],
+  "target_aurocs": [
+    0.75,
+    0.8,
+    0.9
+  ],
+  "epsilons": [
+    0.05,
+    0.01
+  ],
+  "rows_by_n_pos": {
+    "3": {
+      "fa_ge_075": 0.07593397832073327,
+      "power": {
+        "0.75": 0.44808,
+        "0.8": 0.59658,
+        "0.9": 0.88644
+      }
+    },
+    "5": {
+      "fa_ge_075": 0.029765490591270483,
+      "power": {
+        "0.75": 0.62644,
+        "0.8": 0.7936,
+        "0.9": 0.98154
+      }
+    },
+    "8": {
+      "fa_ge_075": 0.008598765085396263,
+      "power": {
+        "0.75": 0.80276,
+        "0.8": 0.92794,
+        "0.9": 0.99868
+      }
+    },
+    "10": {
+      "fa_ge_075": 0.00401723296616322,
+      "power": {
+        "0.75": 0.87034,
+        "0.8": 0.96378,
+        "0.9": 0.99988
+      }
+    },
+    "15": {
+      "fa_ge_075": 0.0007083604680419981,
+      "power": {
+        "0.75": 0.9542,
+        "0.8": 0.99306,
+        "0.9": 1.0
+      }
+    },
+    "20": {
+      "fa_ge_075": 0.00015020371678882807,
+      "power": {
+        "0.75": 0.9833,
+        "0.8": 0.99906,
+        "0.9": 1.0
+      }
+    }
+  },
+  "design_rule_min_n_pos": {
+    "A=0.75_eps=0.05": {
+      "target_auroc": 0.75,
+      "false_accept_ceiling": 0.05,
+      "target_power": 0.8,
+      "min_n_pos_at_n_neg_ample": 8
+    },
+    "A=0.75_eps=0.01": {
+      "target_auroc": 0.75,
+      "false_accept_ceiling": 0.01,
+      "target_power": 0.8,
+      "min_n_pos_at_n_neg_ample": 8
+    },
+    "A=0.8_eps=0.05": {
+      "target_auroc": 0.8,
+      "false_accept_ceiling": 0.05,
+      "target_power": 0.8,
+      "min_n_pos_at_n_neg_ample": 8
+    },
+    "A=0.8_eps=0.01": {
+      "target_auroc": 0.8,
+      "false_accept_ceiling": 0.01,
+      "target_power": 0.8,
+      "min_n_pos_at_n_neg_ample": 8
+    },
+    "A=0.9_eps=0.05": {
+      "target_auroc": 0.9,
+      "false_accept_ceiling": 0.05,
+      "target_power": 0.8,
+      "min_n_pos_at_n_neg_ample": 5
+    },
+    "A=0.9_eps=0.01": {
+      "target_auroc": 0.9,
+      "false_accept_ceiling": 0.01,
+      "target_power": 0.8,
+      "min_n_pos_at_n_neg_ample": 8
+    }
+  },
+  "precision_check_n3_n475_fa075": 0.07134763592024007
+}

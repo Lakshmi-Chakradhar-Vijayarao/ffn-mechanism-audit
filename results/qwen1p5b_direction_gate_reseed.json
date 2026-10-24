@@ -1,0 +1,617 @@
+{
+  "note": "PARTIAL reseed: held-out AUROC of the actual L9 FFN/Attn direction only, refit across 50 seeds from cached features (free, no GPU). Does NOT include the causal flip-rate reseed -- see docstring and CORRECTION_HISTORY_FULL.md for why (Kaggle GPU quota exhausted this session; companion kernel script written but not run).",
+  "peak_layer": 9,
+  "train_n_per_class": 40,
+  "original_seed": 42,
+  "n_seeds_tested": 50,
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+  ],
+  "summary_across_seeds": {
+    "ffn": {
+      "kernel_holdout_auroc": {
+        "n": 50,
+        "mean": 0.6125,
+        "sd": 0.1270918712978922,
+        "min": 0.328125,
+        "max": 0.90625
+      },
+      "enlarged_holdout_auroc": {
+        "n": 50,
+        "mean": 0.6061711773326819,
+        "sd": 0.03363455408728364,
+        "min": 0.4652076209086468,
+        "max": 0.6480898876404493
+      }
+    },
+    "attn": {
+      "kernel_holdout_auroc": {
+        "n": 50,
+        "mean": 0.6146875,
+        "sd": 0.12093426998270589,
+        "min": 0.328125,
+        "max": 0.9375
+      },
+      "enlarged_holdout_auroc": {
+        "n": 50,
+        "mean": 0.6199294577430386,
+        "sd": 0.023688494601038237,
+        "min": 0.5214167073766487,
+        "max": 0.6593942354665364
+      }
+    }
+  },
+  "original_seed42_percentile_within_reseeds": {
+    "ffn": {
+      "kernel_holdout_auroc": {
+        "original_seed42_value": 0.65625,
+        "percentile_within_50_seeds": 0.64
+      },
+      "enlarged_holdout_auroc": {
+        "original_seed42_value": 0.6201660967269175,
+        "percentile_within_50_seeds": 0.56
+      }
+    },
+    "attn": {
+      "kernel_holdout_auroc": {
+        "original_seed42_value": 0.59375,
+        "percentile_within_50_seeds": 0.46
+      },
+      "enlarged_holdout_auroc": {
+        "original_seed42_value": 0.6194626282364435,
+        "percentile_within_50_seeds": 0.42
+      }
+    }
+  },
+  "per_seed": {
+    "1": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.71875,
+        "enlarged_holdout_auroc": 0.6131118710307767
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.65625,
+        "enlarged_holdout_auroc": 0.6118417195896435
+      }
+    },
+    "2": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.53125,
+        "enlarged_holdout_auroc": 0.6338837322911578
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.453125,
+        "enlarged_holdout_auroc": 0.6371763556424036
+      }
+    },
+    "3": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.609375,
+        "enlarged_holdout_auroc": 0.6342354665363947
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.703125,
+        "enlarged_holdout_auroc": 0.6593942354665364
+      }
+    },
+    "4": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.828125,
+        "enlarged_holdout_auroc": 0.5642696629213483
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.796875,
+        "enlarged_holdout_auroc": 0.5965021983390326
+      }
+    },
+    "5": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.46875,
+        "enlarged_holdout_auroc": 0.6190718124084026
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.453125,
+        "enlarged_holdout_auroc": 0.6403419638495359
+      }
+    },
+    "6": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.390625,
+        "enlarged_holdout_auroc": 0.6273571079628726
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.375,
+        "enlarged_holdout_auroc": 0.6458329262335125
+      }
+    },
+    "7": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.703125,
+        "enlarged_holdout_auroc": 0.6195896433805569
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.546875,
+        "enlarged_holdout_auroc": 0.6244357596482658
+      }
+    },
+    "8": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.421875,
+        "enlarged_holdout_auroc": 0.5863312164142648
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.421875,
+        "enlarged_holdout_auroc": 0.5956033219345384
+      }
+    },
+    "9": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.46875,
+        "enlarged_holdout_auroc": 0.6062139716658524
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.59375,
+        "enlarged_holdout_auroc": 0.6244455300439667
+      }
+    },
+    "10": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.609375,
+        "enlarged_holdout_auroc": 0.5675036638983879
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.65625,
+        "enlarged_holdout_auroc": 0.6204689789936492
+      }
+    },
+    "11": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.734375,
+        "enlarged_holdout_auroc": 0.6138251099169516
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.671875,
+        "enlarged_holdout_auroc": 0.6270737664875428
+      }
+    },
+    "12": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.703125,
+        "enlarged_holdout_auroc": 0.6232242305813385
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.578125,
+        "enlarged_holdout_auroc": 0.6267318026380069
+      }
+    },
+    "13": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.578125,
+        "enlarged_holdout_auroc": 0.602227650219834
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.578125,
+        "enlarged_holdout_auroc": 0.621162677088422
+      }
+    },
+    "14": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.765625,
+        "enlarged_holdout_auroc": 0.6332975085490964
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.65625,
+        "enlarged_holdout_auroc": 0.637733268197362
+      }
+    },
+    "15": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.578125,
+        "enlarged_holdout_auroc": 0.5874938935026869
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.59375,
+        "enlarged_holdout_auroc": 0.6061455788959453
+      }
+    },
+    "16": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.671875,
+        "enlarged_holdout_auroc": 0.61285784074255
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.65625,
+        "enlarged_holdout_auroc": 0.6236541279921837
+      }
+    },
+    "17": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.515625,
+        "enlarged_holdout_auroc": 0.6211040547142159
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.46875,
+        "enlarged_holdout_auroc": 0.6123009281875915
+      }
+    },
+    "18": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.90625,
+        "enlarged_holdout_auroc": 0.6114215925744992
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.9375,
+        "enlarged_holdout_auroc": 0.6152125061064974
+      }
+    },
+    "19": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.640625,
+        "enlarged_holdout_auroc": 0.4652076209086468
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.6875,
+        "enlarged_holdout_auroc": 0.5214167073766487
+      }
+    },
+    "20": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.59375,
+        "enlarged_holdout_auroc": 0.494333170493405
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.59375,
+        "enlarged_holdout_auroc": 0.6090180752320469
+      }
+    },
+    "21": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.5,
+        "enlarged_holdout_auroc": 0.6205178309721543
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.46875,
+        "enlarged_holdout_auroc": 0.6186516853932584
+      }
+    },
+    "22": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.78125,
+        "enlarged_holdout_auroc": 0.6289203712750366
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.796875,
+        "enlarged_holdout_auroc": 0.6190522716170006
+      }
+    },
+    "23": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.671875,
+        "enlarged_holdout_auroc": 0.624132877381534
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.65625,
+        "enlarged_holdout_auroc": 0.6365803615046409
+      }
+    },
+    "24": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.484375,
+        "enlarged_holdout_auroc": 0.6211724474841231
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.5625,
+        "enlarged_holdout_auroc": 0.621895456765999
+      }
+    },
+    "25": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.625,
+        "enlarged_holdout_auroc": 0.5705617977528089
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.640625,
+        "enlarged_holdout_auroc": 0.6039472398632144
+      }
+    },
+    "26": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.578125,
+        "enlarged_holdout_auroc": 0.6099462628236444
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.6875,
+        "enlarged_holdout_auroc": 0.6248265754763067
+      }
+    },
+    "27": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.59375,
+        "enlarged_holdout_auroc": 0.6480898876404493
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.625,
+        "enlarged_holdout_auroc": 0.6406057645334635
+      }
+    },
+    "28": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.484375,
+        "enlarged_holdout_auroc": 0.5817782120175867
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.375,
+        "enlarged_holdout_auroc": 0.5387396189545677
+      }
+    },
+    "29": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.328125,
+        "enlarged_holdout_auroc": 0.620410356619443
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.328125,
+        "enlarged_holdout_auroc": 0.6167464582315584
+      }
+    },
+    "30": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.671875,
+        "enlarged_holdout_auroc": 0.6037322911577919
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.703125,
+        "enlarged_holdout_auroc": 0.6447386419149975
+      }
+    },
+    "31": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.6875,
+        "enlarged_holdout_auroc": 0.6109916951636541
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.703125,
+        "enlarged_holdout_auroc": 0.6361700048851979
+      }
+    },
+    "32": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.578125,
+        "enlarged_holdout_auroc": 0.6272203224230581
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.59375,
+        "enlarged_holdout_auroc": 0.6470933072789448
+      }
+    },
+    "33": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.671875,
+        "enlarged_holdout_auroc": 0.6012212994626283
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.71875,
+        "enlarged_holdout_auroc": 0.6307962872496337
+      }
+    },
+    "34": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.875,
+        "enlarged_holdout_auroc": 0.5833610161211529
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.796875,
+        "enlarged_holdout_auroc": 0.6171568148510014
+      }
+    },
+    "35": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.734375,
+        "enlarged_holdout_auroc": 0.6238397655105032
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.75,
+        "enlarged_holdout_auroc": 0.6312554958475818
+      }
+    },
+    "36": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.5625,
+        "enlarged_holdout_auroc": 0.5956912554958476
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.53125,
+        "enlarged_holdout_auroc": 0.6141084513922813
+      }
+    },
+    "37": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.421875,
+        "enlarged_holdout_auroc": 0.6336590131900341
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.59375,
+        "enlarged_holdout_auroc": 0.6292721055202736
+      }
+    },
+    "38": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.703125,
+        "enlarged_holdout_auroc": 0.6338544211040547
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.625,
+        "enlarged_holdout_auroc": 0.6280508060576453
+      }
+    },
+    "39": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.609375,
+        "enlarged_holdout_auroc": 0.6072594040058623
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.578125,
+        "enlarged_holdout_auroc": 0.6163361016121153
+      }
+    },
+    "40": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.515625,
+        "enlarged_holdout_auroc": 0.6320273571079629
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.71875,
+        "enlarged_holdout_auroc": 0.6394235466536395
+      }
+    },
+    "41": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.390625,
+        "enlarged_holdout_auroc": 0.5804005862237421
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.46875,
+        "enlarged_holdout_auroc": 0.6034587200781631
+      }
+    },
+    "42": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.65625,
+        "enlarged_holdout_auroc": 0.6201660967269175
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.59375,
+        "enlarged_holdout_auroc": 0.6194626282364435
+      }
+    },
+    "43": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.484375,
+        "enlarged_holdout_auroc": 0.5715486077186126
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.578125,
+        "enlarged_holdout_auroc": 0.6080898876404495
+      }
+    },
+    "44": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.6875,
+        "enlarged_holdout_auroc": 0.6368050806057646
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.671875,
+        "enlarged_holdout_auroc": 0.6514509037616024
+      }
+    },
+    "45": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.609375,
+        "enlarged_holdout_auroc": 0.5548803126526624
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.625,
+        "enlarged_holdout_auroc": 0.5798045920859796
+      }
+    },
+    "46": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.59375,
+        "enlarged_holdout_auroc": 0.6257156814851002
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.609375,
+        "enlarged_holdout_auroc": 0.6310698583292623
+      }
+    },
+    "47": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.875,
+        "enlarged_holdout_auroc": 0.6188177821201759
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.796875,
+        "enlarged_holdout_auroc": 0.6175574010747436
+      }
+    },
+    "48": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.59375,
+        "enlarged_holdout_auroc": 0.6296140693698095
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.5,
+        "enlarged_holdout_auroc": 0.6195798729848558
+      }
+    },
+    "49": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.578125,
+        "enlarged_holdout_auroc": 0.628343917928676
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.609375,
+        "enlarged_holdout_auroc": 0.6218270639960919
+      }
+    },
+    "50": {
+      "ffn": {
+        "kernel_holdout_auroc": 0.640625,
+        "enlarged_holdout_auroc": 0.6273180263800684
+      },
+      "attn": {
+        "kernel_holdout_auroc": 0.75,
+        "enlarged_holdout_auroc": 0.6322325354176844
+      }
+    }
+  }
+}

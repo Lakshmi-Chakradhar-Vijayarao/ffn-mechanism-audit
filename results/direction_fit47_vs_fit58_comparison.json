@@ -1,0 +1,51 @@
+{
+  "note": "47-fit direction = Section 4.3's gate kernel (kaggle_kernels/paper1-causal-patch-tier1-validated). 58-fit direction = Section 4.4's causal-patching kernel (kaggle_kernels/paper1-causal-patch-real-attn-direction). Both reconstructed from the identical seed-42 shuffle of the 534-item judge-labeled pool; held-out set for the 58-fit AUROC is every item neither direction ever used to fit anything (9 correct, 467 hallucinated -- the causal test's own n=467 pool).",
+  "seed": 42,
+  "mde_auroc_n9_467_one_sided_alpha_05": 0.6604806090887462,
+  "cells": {
+    "L8_ffn": {
+      "cosine_47fit_vs_58fit": 0.7781491477024871,
+      "cosine_resplit_mean": 0.9233593805010106,
+      "cosine_resplit_sd": 0.029569899826021335,
+      "fit58_heldout_auroc": 0.7073518915060671,
+      "fit58_heldout_n_pos": 9,
+      "fit58_heldout_n_neg": 467,
+      "fit58_heldout_exact_two_sided_p": 0.031468357415334144,
+      "fit58_heldout_auroc_resplit_mean": 0.6176362122293599,
+      "fit58_heldout_auroc_resplit_sd": 0.08176975251287473
+    },
+    "L8_attn": {
+      "cosine_47fit_vs_58fit": 0.7428933740428433,
+      "cosine_resplit_mean": 0.9139755940125983,
+      "cosine_resplit_sd": 0.028859711460766498,
+      "fit58_heldout_auroc": 0.6597668332143707,
+      "fit58_heldout_n_pos": 9,
+      "fit58_heldout_n_neg": 467,
+      "fit58_heldout_exact_two_sided_p": 0.10130465251543784,
+      "fit58_heldout_auroc_resplit_mean": 0.5699393290506781,
+      "fit58_heldout_auroc_resplit_sd": 0.08655379984530238
+    },
+    "L9_ffn": {
+      "cosine_47fit_vs_58fit": 0.7379306076742789,
+      "cosine_resplit_mean": 0.916222898074906,
+      "cosine_resplit_sd": 0.03095959150724672,
+      "fit58_heldout_auroc": 0.7242445871996194,
+      "fit58_heldout_n_pos": 9,
+      "fit58_heldout_n_neg": 467,
+      "fit58_heldout_exact_two_sided_p": 0.019383832394667018,
+      "fit58_heldout_auroc_resplit_mean": 0.5687009279086367,
+      "fit58_heldout_auroc_resplit_sd": 0.08222500681533114
+    },
+    "L9_attn": {
+      "cosine_47fit_vs_58fit": 0.7959715068436951,
+      "cosine_resplit_mean": 0.9106523751781151,
+      "cosine_resplit_sd": 0.0299761907722651,
+      "fit58_heldout_auroc": 0.6673804425410421,
+      "fit58_heldout_n_pos": 9,
+      "fit58_heldout_n_neg": 467,
+      "fit58_heldout_exact_two_sided_p": 0.08554526516513401,
+      "fit58_heldout_auroc_resplit_mean": 0.5339995241494171,
+      "fit58_heldout_auroc_resplit_sd": 0.08473221183924233
+    }
+  }
+}

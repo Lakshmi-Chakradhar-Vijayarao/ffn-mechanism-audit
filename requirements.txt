@@ -10,3 +10,4 @@ torch==2.11.0
 transformers==5.2.0
 datasets==4.8.5
 joblib==1.4.2
+statsmodels==0.14.6

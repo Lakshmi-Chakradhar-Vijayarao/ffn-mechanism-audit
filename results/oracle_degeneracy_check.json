@@ -1,0 +1,30 @@
+{
+  "note": "Degeneracy check (code/04's is_repetitive, unmodified) applied to code/66's oracle-direction patched completions at L8 FFN, both c values. Cross-tabulates degeneracy against the Jaccard flip label to check whether the oracle's elevated flip rate is genuine semantic correction or degenerate-loop-breaking credited as 'correct' by the Jaccard heuristic (Sec 4.2's concern).",
+  "layer": 8,
+  "component": "ffn",
+  "elapsed_seconds": 361.6531856060028,
+  "results": {
+    "c20": {
+      "n_valid": 206,
+      "flips": 31,
+      "flip_rate": 0.15048543689320387,
+      "degenerate_total": 100,
+      "degenerate_rate": 0.4854368932038835,
+      "degenerate_among_flips": 15,
+      "degenerate_among_flips_rate": 0.4838709677419355,
+      "degenerate_among_nonflips": 85,
+      "degenerate_among_nonflips_rate": 0.4857142857142857
+    },
+    "c40": {
+      "n_valid": 185,
+      "flips": 39,
+      "flip_rate": 0.21081081081081082,
+      "degenerate_total": 101,
+      "degenerate_rate": 0.5459459459459459,
+      "degenerate_among_flips": 21,
+      "degenerate_among_flips_rate": 0.5384615384615384,
+      "degenerate_among_nonflips": 80,
+      "degenerate_among_nonflips_rate": 0.547945205479452
+    }
+  }
+}

@@ -16,19 +16,18 @@ direction-validity gate that cannot pass at the available number of positives
 class counts). A fold-seed sensitivity sweep on the passive side shows the
 peak-versus-peak FFN-vs-Attention margins (0.003-0.011 AUROC) are an order of
 magnitude smaller than the spread a single cross-validation fold seed
-produces. The constructive output is a ten-item validity checklist (eight
-items for causal-patching studies, two for passive probing), written to be
-used independently of anything about FFNs. It also reports, in full, a leave-one-category-out diagnostic
-whose interpretation changed three times under scrutiny: two permutation
-controls show the collapse is specific to real topic structure (not an
-estimator artifact); a topic-only ceiling calculation rules out the originally
-claimed per-category-base-rate mechanism; and an estimand-matched
-recomputation shows the probe's within-topic discrimination is at chance
-whether or not same-topic items are in training, so the "training-set topic
-overlap" residual an earlier version reported was an artifact of comparing a
-pair-weighted pooled AUROC against a category-averaged one. The surviving
-claim is narrower than any earlier reading — this probe's discrimination lives
-in between-topic pairs, not within-topic ones.
+produces. The constructive output is an eleven-item validity checklist (eight
+items for causal-patching studies, two for passive probing, one for any study
+whose outcome variable or training signal is an automated label), written to
+be used independently of anything about FFNs. It also reports, in full, a
+leave-one-category-out diagnostic for the passive probe: two permutation
+controls show the collapse under leave-one-category-out cross-validation is
+specific to real topic structure, not an artifact of the estimator; a
+topic-only ceiling calculation shows a per-category base-rate account cannot
+explain the probe's discrimination; and an estimand-matched recomputation
+shows the probe's within-topic discrimination is at chance whether or not
+same-topic items are in training. The probe's discrimination lives in
+between-topic pairs, not within-topic ones.
 
 ## Start here — the four validity checks
 
@@ -48,6 +47,9 @@ Two supporting diagnostics:
 | Direction-validity 200-resplit diagnostic | `code/46_direction_validity_resplit_diagnostic.py` | `results/direction_validity_resplit_diagnostic.json` |
 | Label-permutation null for that resplit diagnostic | `code/53_resplit_permutation_null.py` | `results/resplit_permutation_null.json` |
 | Direction-validity gate at the available negative count (3:475, not 3:8) | `code/54_enlarged_negative_holdout_gate.py` | `results/enlarged_negative_holdout_gate.json` |
+| 47-fit (gated) vs. 58-fit (patched) direction: cosine + held-out AUROC | `code/65_direction_fit47_vs_fit58_comparison.py` | `results/direction_fit47_vs_fit58_comparison.json` |
+| Oracle-direction ceiling (in-sample direction, same patching protocol) | `code/66_oracle_direction_ceiling.py` | `results/oracle_direction_ceiling.json` |
+| Degeneracy check on the oracle experiment's completions | `code/67_oracle_degeneracy_check.py` | `results/oracle_degeneracy_check.json` |
 
 ## What's included
 - `draft/` — the paper source: `paper_draft.md` (markdown mirror of the LaTeX
@@ -56,7 +58,7 @@ Two supporting diagnostics:
 - `code/` — all analysis and experiment scripts, numbered roughly in
   pipeline/chronological order. **The numbering has gaps** (e.g. `18`→`20`,
   `32`→`37`): earlier-numbered scripts were superseded by later, corrected
-  versions during iterative review (documented in the paper's Appendix A,
+  versions during iterative review (documented in the paper's Appendix G,
   "Correction History"), or belong to stages whose outputs are already cached
   in `results/*.json`. `05_run_surface_baseline.py` and
   `05_surface_baseline_classifier.py` intentionally share a number — the former
@@ -78,7 +80,7 @@ Two supporting diagnostics:
   `code/48_permuted_pseudocategory_control.py` shows that specific mechanism is
   ruled out (topic identity alone is at or below chance once cross-validated)
   while the collapse itself is real and topic-specific. Both are kept so the
-  revision is auditable; see the paper's §4.10.
+  revision is auditable; see the paper's §4.8.
 - `kaggle_kernels/paper1-category-leakage-cross-arch/` and
   `results/category_leakage_cross_arch_results.json` extended the same
   (invalid) diagnostic across architectures. That analysis is **no longer part
@@ -90,12 +92,21 @@ Two supporting diagnostics:
 
 ## What's excluded, and why
 Raw per-sample hidden-state feature caches (`results/*.npz`, tens to ~100MB
-each) are excluded from this repository. These are intermediate GPU-extraction
-outputs, not final results — every statistic computed from them is already
-saved in the small `results/*.json` files above. Scripts that consume them
-regenerate them on first run (`code/48`, `code/49`, `code/50`), or require the
-earlier feature-extraction stage (`02_cross_arch_component_probe.py`), which
-needs GPU access and model weights.
+each) are generally excluded from this repository. These are intermediate
+GPU-extraction outputs, not final results — every statistic computed from
+them is already saved in the small `results/*.json` files above. Scripts that
+consume them regenerate them on first run (`code/48`, `code/49`, `code/50`),
+or require the earlier feature-extraction stage
+(`02_cross_arch_component_probe.py`), which needs GPU access and model
+weights.
+
+**One disclosed exception:** `results/gpt2_meanpool.npz` (~38MB: 534 items x
+12 layers x 2 components x 768-dim prompt-only mean-pooled FFN/Attention
+features) is shipped despite this general exclusion, specifically so
+`code/50_cv_seed_sensitivity_sweep.py`'s GPT-2 rows — the paper's single
+most load-bearing result (§4.5) — are independently reproducible without the
+unshipped `mech-int` sibling repository (previously required to regenerate
+this exact cache via `code/49`).
 
 Four scripts (`code/01_ffn_causal_patch.py`, `code/03_fisher_geometry_ffn_attn.py`,
 `code/06_difficulty_matched_control.py`, `code/15_sae_feature_gating_utility.py`)

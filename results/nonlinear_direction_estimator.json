@@ -1,0 +1,48 @@
+{
+  "config": {
+    "mlp_hidden": 16,
+    "mlp_epochs": 500,
+    "mlp_lr": 0.01,
+    "mlp_weight_decay": 0.01,
+    "mlp_seed": 42
+  },
+  "note": "Existing linear estimators (diff_of_means, logistic_regression, lda) are in results/alternative_direction_estimators.json; this file adds mlp_gradient on the identical split for direct comparison.",
+  "results": {
+    "8": {
+      "ffn_mlp_gradient": {
+        "auroc": 0.08333333333333333,
+        "bootstrap_ci_95": [
+          0.0,
+          0.33333333333333337
+        ],
+        "n_test": 11
+      },
+      "attn_mlp_gradient": {
+        "auroc": 0.08333333333333333,
+        "bootstrap_ci_95": [
+          0.0,
+          0.33333333333333337
+        ],
+        "n_test": 11
+      }
+    },
+    "9": {
+      "ffn_mlp_gradient": {
+        "auroc": 0.08333333333333333,
+        "bootstrap_ci_95": [
+          0.0,
+          0.33333333333333337
+        ],
+        "n_test": 11
+      },
+      "attn_mlp_gradient": {
+        "auroc": 0.08333333333333333,
+        "bootstrap_ci_95": [
+          0.0,
+          0.4
+        ],
+        "n_test": 11
+      }
+    }
+  }
+}

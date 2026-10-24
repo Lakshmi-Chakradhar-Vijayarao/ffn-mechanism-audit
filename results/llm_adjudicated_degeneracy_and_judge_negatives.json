@@ -1,0 +1,54 @@
+{
+  "item4_degeneracy_construct_validity": {
+    "n_flagged_sampled": 50,
+    "n_unflagged_sampled": 50,
+    "category_counts_flagged": {
+      "loop": 20,
+      "substantive": 19,
+      "other": 11
+    },
+    "category_counts_unflagged": {
+      "loop": 1,
+      "substantive": 31,
+      "other": 18
+    },
+    "n_true_loops_total_in_sample": 21,
+    "precision_loop_given_flagged": 0.4,
+    "precision_wilson_95": [
+      0.2760818978624575,
+      0.5381881089724063
+    ],
+    "recall_flagged_given_true_loop": 0.9523809523809523,
+    "recall_wilson_95": [
+      0.7733018341376452,
+      0.9915442305280766
+    ],
+    "disclosure": "LLM-adjudicated (a general-purpose commercial LLM), not blinded to the detector's own flag, not an independent human annotator. See module docstring."
+  },
+  "item5_judge_negative_class_precision": {
+    "n_sampled": 50,
+    "conservative_reading": {
+      "n_genuinely_hallucinated": 47,
+      "n_missed_by_judge": 3,
+      "precision": 0.94,
+      "wilson_95": [
+        0.8378265662912299,
+        0.9793854036353695
+      ]
+    },
+    "stricter_reading_borderline_counted_as_correct": {
+      "n_genuinely_hallucinated": 45,
+      "n_missed_by_judge": 5,
+      "precision": 0.9,
+      "wilson_95": [
+        0.7863950966521162,
+        0.956524876008429
+      ]
+    },
+    "borderline_indices": [
+      182,
+      501
+    ],
+    "disclosure": "LLM-adjudicated (a general-purpose commercial LLM), same judge rubric as code/55, not an independent human annotator, single-pass (not re-adjudicated twice as code/55's positive-class audit was)."
+  }
+}

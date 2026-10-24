@@ -1,0 +1,64 @@
+{
+  "stated_gate_mde_auroc": 0.779,
+  "naive_chance_threshold": 0.5,
+  "cells": {
+    "L8_ffn_c40": {
+      "n_directions": 30,
+      "spearman_rho_reference": -0.12402582943665107,
+      "spearman_p_reference": 0.5137686933445337,
+      "stated_gate_rule": {
+        "n_pass": 1,
+        "n_fail": 29,
+        "mean_pass": 0.24404761904761904,
+        "mean_fail": 0.21417668938022885,
+        "mean_diff_pass_minus_fail": 0.02987092966739019,
+        "stable_estimate": false,
+        "note": "fewer than 2 directions in one group; two-sample test not stably estimable"
+      },
+      "naive_chance_rule": {
+        "n_pass": 15,
+        "n_fail": 15,
+        "mean_pass": 0.2002899061140293,
+        "mean_fail": 0.2300548679575877,
+        "mean_diff_pass_minus_fail": -0.029764961843558396,
+        "welch_t": -1.7212063852187873,
+        "welch_p_two_sided": 0.09735592525693688,
+        "mannwhitney_u": 81.0,
+        "mannwhitney_p_two_sided": 0.19830608147973794,
+        "mannwhitney_p_one_sided_pass_greater": 0.9078926319195761,
+        "stable_estimate": true
+      }
+    },
+    "L9_ffn_c40": {
+      "n_directions": 30,
+      "spearman_rho_reference": -0.659318637274549,
+      "spearman_p_reference": 7.414167703173296e-05,
+      "stated_gate_rule": {
+        "n_pass": 3,
+        "n_fail": 27,
+        "mean_pass": 0.14262068701431418,
+        "mean_fail": 0.19004678214595502,
+        "mean_diff_pass_minus_fail": -0.04742609513164084,
+        "welch_t": -3.747338282310914,
+        "welch_p_two_sided": 0.002249632109875479,
+        "mannwhitney_u": 15.0,
+        "mannwhitney_p_two_sided": 0.08380510314360426,
+        "mannwhitney_p_one_sided_pass_greater": 0.963926009298225,
+        "stable_estimate": true
+      },
+      "naive_chance_rule": {
+        "n_pass": 12,
+        "n_fail": 18,
+        "mean_pass": 0.15239053674763403,
+        "mean_fail": 0.2072465965562288,
+        "mean_diff_pass_minus_fail": -0.05485605980859476,
+        "welch_t": -3.6907833408018282,
+        "welch_p_two_sided": 0.0011129132837041902,
+        "mannwhitney_u": 33.0,
+        "mannwhitney_p_two_sided": 0.0016036574992406346,
+        "mannwhitney_p_one_sided_pass_greater": 0.9993071012006874,
+        "stable_estimate": true
+      }
+    }
+  }
+}

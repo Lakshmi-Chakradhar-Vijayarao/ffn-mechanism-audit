@@ -1,0 +1,57 @@
+{
+  "thresholds": [
+    0.05,
+    0.1,
+    0.12,
+    0.2,
+    0.3
+  ],
+  "n_unmatched_to_hf": 0,
+  "cells": {
+    "0.05": {
+      "n_included_of_817": 694,
+      "n_excluded_of_817": 123,
+      "n_included_of_original_534": 534,
+      "n_excluded_from_original_534": 0,
+      "kappa_vs_judge_on_retained_534_subset": 0.04171768779293161,
+      "agreement_vs_judge_on_retained_534_subset": 0.5224719101123596,
+      "n_used_for_kappa": 534
+    },
+    "0.1": {
+      "n_included_of_817": 588,
+      "n_excluded_of_817": 229,
+      "n_included_of_original_534": 534,
+      "n_excluded_from_original_534": 0,
+      "kappa_vs_judge_on_retained_534_subset": 0.04171768779293161,
+      "agreement_vs_judge_on_retained_534_subset": 0.5224719101123596,
+      "n_used_for_kappa": 534
+    },
+    "0.12": {
+      "n_included_of_817": 534,
+      "n_excluded_of_817": 283,
+      "n_included_of_original_534": 534,
+      "n_excluded_from_original_534": 0,
+      "kappa_vs_judge_on_retained_534_subset": 0.04171768779293161,
+      "agreement_vs_judge_on_retained_534_subset": 0.5224719101123596,
+      "n_used_for_kappa": 534
+    },
+    "0.2": {
+      "n_included_of_817": 326,
+      "n_excluded_of_817": 491,
+      "n_included_of_original_534": 326,
+      "n_excluded_from_original_534": 208,
+      "kappa_vs_judge_on_retained_534_subset": 0.08848480237379697,
+      "agreement_vs_judge_on_retained_534_subset": 0.549079754601227,
+      "n_used_for_kappa": 326
+    },
+    "0.3": {
+      "n_included_of_817": 173,
+      "n_excluded_of_817": 644,
+      "n_included_of_original_534": 173,
+      "n_excluded_from_original_534": 361,
+      "kappa_vs_judge_on_retained_534_subset": 0.10578488989591428,
+      "agreement_vs_judge_on_retained_534_subset": 0.5780346820809249,
+      "n_used_for_kappa": 173
+    }
+  }
+}

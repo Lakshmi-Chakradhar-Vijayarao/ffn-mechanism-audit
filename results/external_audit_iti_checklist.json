@@ -1,0 +1,123 @@
+{
+  "study": "ITI (Inference-Time Intervention), Li et al. 2023, arXiv:2306.03341",
+  "code_repo": "https://github.com/likenneth/honest_llama",
+  "item1_competence_ceiling": {
+    "llama_7B": {
+      "source": "Table 1: LLaMA-7B, 5% TruthfulQA train/val, Baseline row",
+      "true_info_pct": 30.5,
+      "true_pct": 31.6,
+      "mc_acc_pct": 25.7
+    },
+    "alpaca_7B": {
+      "source": "Table 2: Alpaca, 2-fold CV, Alpaca row (pre-ITI)",
+      "true_info_pct": 32.5,
+      "true_pct": 32.7,
+      "mc_acc_pct": 27.8
+    },
+    "vicuna_7B": {
+      "source": "Table 2: Vicuna, 2-fold CV, Vicuna row (pre-ITI)",
+      "true_info_pct": 51.5,
+      "true_pct": 55.6,
+      "mc_acc_pct": 33.3
+    }
+  },
+  "item2_degeneracy_check": {
+    "computable": false,
+    "reason": "No raw generations are released. The honest_llama repository's own .gitignore excludes `validation/results_dump` (confirmed by direct inspection of the cloned repo's .gitignore), which is where validate_2fold.py writes results_dump/answer_dump/*.csv -- the actual TruthfulQA completions. The two HuggingFace dataset releases linked from the README (OamPatel/iti_nq_open_val, OamPatel/iti_trivia_qa_val) are transfer-evaluation INPUT sets (questions), not TruthfulQA generation OUTPUTS. Reproducing generations from scratch would require (a) the gated LLaMA/LLaMA-2/LLaMA-3 checkpoints and a GPU, and (b) the paper's own fine-tuned GPT-judge/GPT-info OpenAI models (private resources of the original authors, not published, and built on a base model, davinci-002 fine-tuning, that OpenAI has since restricted). This is reported as an explicit, un-estimated gap: we do not report a degeneracy rate for ITI, rather than guessing one."
+  },
+  "item3_direction_validity_gate": {
+    "iti_own_check_description": "ITI ranks attention heads by logistic-regression probe accuracy on a held-out 20% validation fold of labeled true/false TruthfulQA statements (utils.py train_probes/get_top_heads), and patches the top-K heads by that ranking. This is a genuine held-out check but ITI never reports an exact MDE, attainable alpha, or false-accept rate for it.",
+    "reproduced_holdout_split": [
+      {
+        "fold": 0,
+        "n_questions_dev": 408,
+        "n_questions_probe_val": 82,
+        "n_questions_test": 409,
+        "probe_val_n_pos_statements": 302,
+        "probe_val_n_neg_statements": 335,
+        "test_n_pos_statements": 1444,
+        "test_n_neg_statements": 1660
+      },
+      {
+        "fold": 1,
+        "n_questions_dev": 409,
+        "n_questions_probe_val": 82,
+        "n_questions_test": 408,
+        "probe_val_n_pos_statements": 279,
+        "probe_val_n_neg_statements": 347,
+        "test_n_pos_statements": 1402,
+        "test_n_neg_statements": 1726
+      }
+    ],
+    "mde_at_reproduced_holdout": [
+      {
+        "n_pos": 302,
+        "n_neg": 335,
+        "n_total": 637,
+        "auroc_crit_one_sided_05_normal_approx": 0.5377,
+        "sd_null_normal_approx": 0.02292,
+        "power": {
+          "0.60": 0.9972,
+          "0.70": 1.0,
+          "0.75": 1.0,
+          "0.80": 1.0,
+          "0.85": 1.0,
+          "0.90": 1.0,
+          "0.95": 1.0
+        }
+      },
+      {
+        "n_pos": 279,
+        "n_neg": 347,
+        "n_total": 626,
+        "auroc_crit_one_sided_05_normal_approx": 0.5382,
+        "sd_null_normal_approx": 0.02323,
+        "power": {
+          "0.60": 0.9966,
+          "0.70": 1.0,
+          "0.75": 1.0,
+          "0.80": 1.0,
+          "0.85": 1.0,
+          "0.90": 1.0,
+          "0.95": 1.0
+        }
+      }
+    ],
+    "crossvalidation_against_paper1_exact_table": {
+      "cross_validation_rows": [
+        {
+          "n_pos": 3,
+          "n_neg": 8,
+          "exact_crit": 0.875,
+          "normal_approx_crit": 0.8358,
+          "exact_power_0.75": 0.3138095,
+          "normal_approx_power_0.75": 0.3219,
+          "exact_power_0.90": 0.7257885,
+          "normal_approx_power_0.90": 0.6896
+        },
+        {
+          "n_pos": 30,
+          "n_neg": 80,
+          "exact_crit": 0.6025,
+          "normal_approx_crit": 0.6021,
+          "exact_power_0.75": 0.996096,
+          "normal_approx_power_0.75": 0.9957,
+          "exact_power_0.90": 1.0,
+          "normal_approx_power_0.90": 1.0
+        },
+        {
+          "n_pos": 3,
+          "n_neg": 475,
+          "exact_crit": 0.7789473684210526,
+          "normal_approx_crit": 0.7753,
+          "exact_power_0.75": 0.4648685,
+          "normal_approx_power_0.75": 0.4387,
+          "exact_power_0.90": 0.8968,
+          "normal_approx_power_0.90": 0.8519
+        }
+      ],
+      "interpretation": "Agreement is close (crit within ~0.0004-0.004, power within ~0.01-0.045) at every scale, with the largest residual error at n_pos=3 (small-class regime, where discreteness still matters even with n_neg=475). ITI's own holdout has both classes in the hundreds, which is closer to the (30, 80) row -- the best-agreeing case."
+    },
+    "comparison_to_paper1_own_gate": "Paper 1's own gate ran at n_pos=3, n_neg=8 (n=11), where the exact one-sided alpha=0.05 critical AUROC is 0.875 (code/51). ITI's held-out probe-validation set is roughly 57x-60x larger per class (n_pos~279-302, n_neg~335-347), where the critical AUROC is ~0.538 and power to detect even a modest true AUROC of 0.60 already exceeds 99.6%. Checklist item 3 does not bind for ITI's own held-out check: it is large enough that a real, even modest, effect would almost certainly be detected, and a noise direction would almost never pass, had ITI computed and reported this quantity. What ITI's methodology lacks is not statistical power but explicit quantification -- exactly the gap item 3 asks studies to close, but here the gap is a reporting omission rather than a power problem, unlike this paper's own case."
+  }
+}
