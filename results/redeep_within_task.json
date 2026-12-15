@@ -1,0 +1,11 @@
+{
+ "Data2txt: halluc_rate": 0.82,
+ "Data2txt: redeep_heldout_auc_within": 0.4113670581150256,
+ "QA: halluc_rate": 0.3466666666666667,
+ "QA: redeep_heldout_auc_within": 0.5849980376766092,
+ "Summary: halluc_rate": 0.34,
+ "Summary: redeep_heldout_auc_within": 0.6255892255892255,
+ "shortcuts_auc": 0.7207934971554992,
+ "shortcuts_plus_redeep_auc": 0.7303759086599241,
+ "redeep_increment_over_shortcuts": 0.009582411504424787
+}

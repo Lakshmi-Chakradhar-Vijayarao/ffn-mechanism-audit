@@ -1,0 +1,22 @@
+{
+ "closed_form": {
+  "data2txt_vs_rest": 0.7118560366624526,
+  "task_rate_score": 0.7133375474083439
+ },
+ "task_type": {
+  "pooled": 0.667975663716814,
+  "per_fold": 0.6942276563683196
+ },
+ "task_type+log_words+n_chunks": {
+  "pooled": 0.7207934971554992,
+  "per_fold": 0.7352905018628931
+ },
+ "task_type+log_words+n_chunks+redeep_heldout": {
+  "pooled": 0.7303759086599241,
+  "per_fold": 0.7431347913855857
+ },
+ "redeep_heldout_alone": {
+  "pooled": 0.7390585493046776,
+  "per_fold": 0.7394502395029361
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "n_chunks": 1159,
+ "n_responses": 450,
+ "chunk_halluc_rate": 0.25107851596203623,
+ "response_halluc_rate": 0.5022222222222222,
+ "insample_auc": 0.7472542667509482,
+ "reproduces_published": true,
+ "insample_chunk_auc": 0.7716439419133134,
+ "insample_ranking": {
+  "heads": [
+   28,
+   19,
+   30
+  ],
+  "layers": [
+   30,
+   29,
+   20,
+   18
+  ]
+ },
+ "heldout_auc_mean": 0.7390585493046776,
+ "heldout_auc_seed_range": [
+  0.7339799304677623,
+  0.7447653286978508
+ ],
+ "heldout_auc_ci_mean": [
+  0.6911486045846795,
+  0.7850313382029108
+ ],
+ "heldout_perfold_auc_mean": 0.7394502395029361,
+ "optimism": 0.008195717446270456,
+ "heldout_auc_reselect_ijk_mean": 0.7184062895069532,
+ "random_selection_auc_mean": 0.6702420788558787,
+ "random_selection_auc_p2_5_97_5": [
+  0.5896570796460178,
+  0.7216646254740834
+ ],
+ "task_type_counts": {
+  "Data2txt": 150,
+  "QA": 150,
+  "Summary": 150
+ },
+ "shortcut_auc": {
+  "n_chunks": 0.5438102481036662,
+  "log_words": 0.5704487989886219,
+  "task_type": 0.667975663716814,
+  "task_type+log_words+n_chunks": 0.7207934971554992
+ },
+ "shortcut_raw_auc": {
+  "n_chunks": 0.5648506637168141,
+  "log_words": 0.5846930309734514
+ }
+}
