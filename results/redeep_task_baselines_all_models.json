@@ -1,0 +1,168 @@
+{
+ "gpt-3.5-turbo-0613": {
+  "n": 450,
+  "halluc_rate": 0.10222222222222223,
+  "rate_by_task": {
+   "Data2txt": 0.24666666666666667,
+   "QA": 0.03333333333333333,
+   "Summary": 0.02666666666666667
+  },
+  "n_by_task": {
+   "Data2txt": 150,
+   "QA": 150,
+   "Summary": 150
+  },
+  "data2txt_flag_auc": 0.7623224278949634,
+  "data2txt_flag_ci": [
+   0.6970774313716067,
+   0.81876860743396
+  ],
+  "task_rate_auc": 0.7663581575548859,
+  "log_words_auc": 0.7511569091691778,
+  "task_logwords_cv_perfold": 0.7891623435356797,
+  "task_logwords_cv_pooled": 0.7679374730951356,
+  "task_logwords_cv_pooled_ci_mean": [
+   0.6989873236366323,
+   0.8293606483731459
+  ]
+ },
+ "gpt-4-0613": {
+  "n": 450,
+  "halluc_rate": 0.09333333333333334,
+  "rate_by_task": {
+   "Data2txt": 0.23333333333333334,
+   "QA": 0.006666666666666667,
+   "Summary": 0.04
+  },
+  "n_by_task": {
+   "Data2txt": 150,
+   "QA": 150,
+   "Summary": 150
+  },
+  "data2txt_flag_auc": 0.7757352941176471,
+  "data2txt_flag_ci": [
+   0.7129530024861349,
+   0.8314178035891756
+  ],
+  "task_rate_auc": 0.7976190476190477,
+  "log_words_auc": 0.6830648926237162,
+  "task_logwords_cv_perfold": 0.7911963424254578,
+  "task_logwords_cv_pooled": 0.76218633286648,
+  "task_logwords_cv_pooled_ci_mean": [
+   0.6920702445093853,
+   0.8234810608217848
+  ]
+ },
+ "llama-2-13b-chat": {
+  "n": 450,
+  "halluc_rate": 0.46,
+  "rate_by_task": {
+   "Data2txt": 0.92,
+   "QA": 0.24,
+   "Summary": 0.22
+  },
+  "n_by_task": {
+   "Data2txt": 150,
+   "QA": 150,
+   "Summary": 150
+  },
+  "data2txt_flag_auc": 0.808641975308642,
+  "data2txt_flag_ci": [
+   0.7749270977237523,
+   0.8435299371402105
+  ],
+  "task_rate_auc": 0.8131150474145643,
+  "log_words_auc": 0.7630862209498818,
+  "task_logwords_cv_perfold": 0.8408489939184621,
+  "task_logwords_cv_pooled": 0.8322399157074412,
+  "task_logwords_cv_pooled_ci_mean": [
+   0.7917337783602374,
+   0.8711459150530281
+  ]
+ },
+ "llama-2-70b-chat": {
+  "n": 450,
+  "halluc_rate": 0.38,
+  "rate_by_task": {
+   "Data2txt": 0.7466666666666667,
+   "QA": 0.23333333333333334,
+   "Summary": 0.16
+  },
+  "n_by_task": {
+   "Data2txt": 150,
+   "QA": 150,
+   "Summary": 150
+  },
+  "data2txt_flag_auc": 0.75938502169402,
+  "data2txt_flag_ci": [
+   0.7204749084308805,
+   0.8003753331543018
+  ],
+  "task_rate_auc": 0.7766773564736213,
+  "log_words_auc": 0.6763503741432434,
+  "task_logwords_cv_perfold": 0.7914092834566487,
+  "task_logwords_cv_pooled": 0.7781540170617703,
+  "task_logwords_cv_pooled_ci_mean": [
+   0.7305615534949499,
+   0.823696819928187
+  ]
+ },
+ "llama-2-7b-chat": {
+  "n": 450,
+  "halluc_rate": 0.5022222222222222,
+  "rate_by_task": {
+   "Data2txt": 0.82,
+   "QA": 0.3466666666666667,
+   "Summary": 0.34
+  },
+  "n_by_task": {
+   "Data2txt": 150,
+   "QA": 150,
+   "Summary": 150
+  },
+  "data2txt_flag_auc": 0.7118560366624526,
+  "data2txt_flag_ci": [
+   0.6719779320468785,
+   0.7513518731189608
+  ],
+  "task_rate_auc": 0.7133375474083439,
+  "log_words_auc": 0.5846930309734514,
+  "task_logwords_cv_perfold": 0.7407518408049212,
+  "task_logwords_cv_pooled": 0.7259298949115045,
+  "task_logwords_cv_pooled_ci_mean": [
+   0.6775399969027048,
+   0.77253044231754
+  ]
+ },
+ "mistral-7B-instruct": {
+  "n": 450,
+  "halluc_rate": 0.5577777777777778,
+  "rate_by_task": {
+   "Data2txt": 0.8933333333333333,
+   "QA": 0.20666666666666667,
+   "Summary": 0.5733333333333334
+  },
+  "n_by_task": {
+   "Data2txt": 150,
+   "QA": 150,
+   "Summary": 150
+  },
+  "data2txt_flag_auc": 0.7267312658912091,
+  "data2txt_flag_ci": [
+   0.6908406568419161,
+   0.762008331994215
+  ],
+  "task_rate_auc": 0.8093155018118481,
+  "log_words_auc": 0.717652005045146,
+  "task_logwords_cv_perfold": 0.8320310069112477,
+  "task_logwords_cv_pooled": 0.825031532162806,
+  "task_logwords_cv_pooled_ci_mean": [
+   0.7860619423246827,
+   0.8616193413307534
+  ]
+ },
+ "_gate": {
+  "llama2_7b_sanity_ok": true,
+  "n_models_lower_ci_gt_0.60": 6
+ }
+}

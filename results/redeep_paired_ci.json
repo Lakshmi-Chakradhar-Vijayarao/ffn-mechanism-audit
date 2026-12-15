@@ -1,0 +1,21 @@
+{
+ "redeep_minus_meta": {
+  "point_mean": 0.00415973764004303,
+  "ci_mean": [
+   -0.03835705055527007,
+   0.047940909435690945
+  ],
+  "share_boot_gt0_mean": 0.5715250000000001,
+  "n_seeds_ci_excludes_0": 0
+ },
+ "meta_plus_redeep_minus_meta": {
+  "point_mean": 0.007844289522692621,
+  "ci_mean": [
+   -0.006758033464107245,
+   0.022617429406642096
+  ],
+  "share_boot_gt0_mean": 0.8327,
+  "n_seeds_ci_excludes_0": 0
+ },
+ "note": "ReDeEP folds (response-grouped, audit.folds) and metadata folds (perm over rows) differ; the comparison uses the metadata model's test folds for both, scoring ReDeEP's out-of-fold held-out score on them."
+}
