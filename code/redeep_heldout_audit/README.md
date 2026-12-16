@@ -12,8 +12,10 @@ All scripts read only ReDeEP's released per-chunk scores (`log/test_llama2_7B/ll
 | `cross_task.py` | `results/redeep_cross_task.json` | Gates B and C. Rank on one task, score another (QA→Summary 0.64 [0.54, 0.73]; Summary→QA 0.60 [0.51, 0.69]); top-set Jaccard vs split-half; nested ranking within each task (0.38 / 0.59 / 0.58), with i,j,k re-chosen. |
 | `within_task_random.py` | `results/redeep_within_task_random.json` | Descriptive control, added after the gate: heads and layers drawn at random from ReDeEP's 32 label-free candidate heads and 32 layers, within each task (0.44 / 0.55 / 0.63; 200 draws). |
 | `task_baselines_all_models.py` | `results/redeep_task_baselines_all_models.json` | Gate A, labels only (pass RAGTruth `response.jsonl` instead of the chunk file). Data-to-text flag with CI and task + log-words CV on all six RAGTruth test sets (13B: flag 0.809; task + length pooled 0.832 [0.792, 0.871], per fold 0.841). |
+| `reanalysis.py` | `results/redeep_reanalysis_7B.json`, `results/redeep_13b/redeep_reanalysis_13B.json` | Gate R (`GATE_redeep_reanalysis_16Dec.md`, frozen 16 Dec 10:43 IST; hash in the `.FROZEN.txt` file). One set of stratified folds per seed shared by every model (20 seeds); one bootstrap of responses shared across seeds. 7B: held-out detector 0.738 vs metadata 0.735, difference +0.003 [−0.038, 0.042], increment +0.008 [−0.005, 0.021], optimism 0.010 [0.004, 0.016]; between-task pairs 73%, within-task pairs 0.554 vs random 0.551. 13B: difference −0.053 [−0.093, −0.013]. |
+| `reanalysis2.py` | `results/redeep_gate_r2/` | Gate R2 (`GATE_redeep_reanalysis2_16Dec.md`, frozen 16 Dec 11:00 IST). Pooled-AUROC paired comparison, per-task percentiles against random candidates, and the input CSV for the refit-based test with `baseline-increment` 0.13.0 (`bi7.*`, `bi13.*`; command in the rule file). 7B: +0.018 [−0.00005, 0.035], inconclusive; 13B: −0.002 [−0.009, 0.005], inconclusive. The CSV holds values derived from ReDeEP's released scores and is written locally, not distributed. |
 
-Usage (each script):
+Usage (each script; for the 13B re-analysis pass `results/redeep_13b/scores_13B.jsonl` converted to the released list format, see `code/redeep_13b/README.md`):
 
     python -I <script>.py <llama2_7B_response_chunk.json> <source_info.jsonl> > ../../results/<output>.json
 

@@ -1,0 +1,66 @@
+{
+ "n_responses": 450,
+ "n_chunks": 1226,
+ "n_hallucinated_responses": 207,
+ "setting": [
+  9,
+  3,
+  1.8,
+  1
+ ],
+ "published": 0.8244,
+ "step1_insample_auc": 0.7975785769666607,
+ "step1_ranking": {
+  "heads": [
+   1,
+   0,
+   9,
+   15,
+   11,
+   28,
+   16,
+   31,
+   3
+  ],
+  "layers": [
+   30,
+   11,
+   23
+  ]
+ },
+ "step1_R_pass": false,
+ "heldout_auc_pooled_mean": 0.782481461601161,
+ "heldout_auc_pooled_range": [
+  0.7624301703743465,
+  0.7954315023558179
+ ],
+ "heldout_auc_foldmean_mean": 0.7874765246831685,
+ "optimism_insample_minus_heldout": 0.015097115365499625,
+ "arms_foldmean_auc": {
+  "redeep": 0.7874765246831685,
+  "meta": 0.8394020533660322,
+  "meta_plus_redeep": 0.8372884064520125
+ },
+ "step2": {
+  "redeep_minus_meta": {
+   "point_mean": -0.051925528682863695,
+   "ci_mean": [
+    -0.09372825887078293,
+    -0.01025983473935509
+   ],
+   "share_boot_gt0_mean": 0.01,
+   "n_seeds_ci_excludes_0": 20
+  },
+  "meta_plus_redeep_minus_meta": {
+   "point_mean": -0.0021136469140198622,
+   "ci_mean": [
+    -0.011292858899415363,
+    0.006809628909207555
+   ],
+   "share_boot_gt0_mean": 0.354925,
+   "n_seeds_ci_excludes_0": 0
+  },
+  "note": "ReDeEP folds (response-grouped, audit.folds) and metadata folds (perm over rows) differ; the comparison uses the metadata model's test folds for both, scoring ReDeEP's out-of-fold held-out score on them."
+ },
+ "step2_outcome": "H3 ReDeEP worse"
+}
