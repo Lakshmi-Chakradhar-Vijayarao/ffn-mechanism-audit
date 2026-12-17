@@ -1,0 +1,165 @@
+{
+ "version": "0.13.0",
+ "n_items": 450,
+ "n_groups": 450,
+ "positive_rate": 0.5022222222222222,
+ "grouped": true,
+ "warnings": [],
+ "settings": {
+  "families": [
+   "linear",
+   "spline",
+   "gbm"
+  ],
+  "n_seeds": 2,
+  "n_perm": 200,
+  "n_boot": 0,
+  "perm_strata": [
+   "task_type"
+  ],
+  "score_transform": "rank",
+  "rank_within": null,
+  "risk_bins": 0,
+  "null": "residual_gbm",
+  "perm_stop": 10,
+  "interval": "delong"
+ },
+ "detector_auc": 0.7959465865992414,
+ "detector_auc_ci": [
+  0.752399326510848,
+  0.8361645431054001
+ ],
+ "baseline_auc": {
+  "task_type": 0.674442951959545,
+  "log_words": 0.5753249446902655,
+  "n_chunks": 0.5484799699747156
+ },
+ "families": {
+  "linear": {
+   "baseline_auc": 0.7264489175094817,
+   "plus_detector_auc": 0.8160852560050569,
+   "increment": 0.08963633849557517
+  },
+  "spline": {
+   "baseline_auc": 0.728602046460177,
+   "plus_detector_auc": 0.8213594342604298,
+   "increment": 0.09275738780025278
+  },
+  "gbm": {
+   "baseline_auc": 0.7271649810366625,
+   "plus_detector_auc": 0.8131370496207333,
+   "increment": 0.0859720685840708
+  }
+ },
+ "headline_family": "spline",
+ "baselines_combined_auc": 0.728602046460177,
+ "baselines_plus_detector_auc": 0.8213594342604298,
+ "increment": 0.09275738780025278,
+ "increment_se": 0.01804606838955156,
+ "increment_ci": [
+  0.057387743415193745,
+  0.1281270321853118
+ ],
+ "increment_ci_note": "clustered DeLong interval on seed-averaged out-of-fold predictions; coverage validated in simulation (0.905-0.965); decides the primary verdict",
+ "null_score_model": "gbm",
+ "detector_r2_from_baselines": 0.3587619988321771,
+ "increment_seed0": 0.09296973767383065,
+ "increment_perm_p": 0.004975124378109453,
+ "n_perm_drawn": 200,
+ "null_summary": {
+  "observed": 0.09296973767383065,
+  "mean": 0.00016899099241471648,
+  "sd": 0.0056358029959091924,
+  "q025": -0.008054973925410847,
+  "q975": 0.012487654077117665,
+  "min": -0.011526153603034106,
+  "max": 0.032662373577749704,
+  "exceedances": 0
+ },
+ "strata": {
+  "task_type": {
+   "within": {
+    "Data2txt": {
+     "n": 150,
+     "positive_rate": 0.82,
+     "detector_auc": 0.5679012345679012,
+     "detector_auc_ci": [
+      0.4576,
+      0.6812934970560575
+     ]
+    },
+    "QA": {
+     "n": 150,
+     "positive_rate": 0.3466666666666667,
+     "detector_auc": 0.7350863422291993,
+     "detector_auc_ci": [
+      0.6422534922700911,
+      0.8194943295552352
+     ]
+    },
+    "Summary": {
+     "n": 150,
+     "positive_rate": 0.34,
+     "detector_auc": 0.7732224202812438,
+     "detector_auc_ci": [
+      0.6872885898320681,
+      0.8494227782357969
+     ]
+    }
+   },
+   "base_rate_only_auc": 0.674442951959545
+  }
+ },
+ "adds_information": true,
+ "gain": 0.09275738780025278,
+ "gain_ci": {
+  "level": 0.95,
+  "lower": 0.057387743415193745,
+  "upper": 0.1281270321853118,
+  "method": "delong"
+ },
+ "incremental_prediction": {
+  "question": "does the score improve held-out prediction beyond the declared baselines, under the declared model families?",
+  "verdict": "PASS",
+  "reason": "lower 95% bound +0.057 > minimum gain +0.000",
+  "criterion": "lower 95% bound > minimum_gain",
+  "minimum_gain": 0.0,
+  "interval_validated": true
+ },
+ "conditional_information": {
+  "question": "does the score carry information about the label beyond the baselines?",
+  "status": "experimental",
+  "adds_information": true,
+  "p": 0.004975124378109453,
+  "note": "permutation test of conditional independence; false flags exceed the nominal rate when a baseline's effect varies across categories or the score is an XOR-like or higher-order function of the baselines (docs/prereg/PREREG_DIAG.md); not used for any verdict or gate"
+ },
+ "statistical_preset": {
+  "name": "custom",
+  "seeds": 2,
+  "n_perm": 200,
+  "perm_stop": 10,
+  "interval": "delong",
+  "null": "residual_gbm",
+  "families": [
+   "linear",
+   "spline",
+   "gbm"
+  ]
+ },
+ "validity": {
+  "status": "within_validated_range",
+  "reasons": [],
+  "notes": [],
+  "envelope": {
+   "min_groups": 60,
+   "min_minority_class": 30,
+   "max_baseline_columns": 10,
+   "max_group_size": 40,
+   "largest_calibrated_rows": 10000,
+   "outcomes": [
+    "binary",
+    "ordinal (3-10 integer levels)"
+   ]
+  }
+ }
+}
