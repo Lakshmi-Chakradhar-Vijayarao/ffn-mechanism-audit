@@ -1,0 +1,10 @@
+{
+ "n_random": 200,
+ "selected_within": 0.7515966136937472,
+ "random_p50": 0.6915565126986485,
+ "random_p97_5": 0.7295540620822812,
+ "random_max": 0.7403831872864993,
+ "percentile_of_selected": 100.0,
+ "share_random_at_or_above": 0.0,
+ "beyond_random": true
+}

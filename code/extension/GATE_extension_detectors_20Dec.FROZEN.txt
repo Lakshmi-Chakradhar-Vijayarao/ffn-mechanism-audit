@@ -1,0 +1,4 @@
+Gate X frozen 2026-12-20 18:30:54 IST
+GATE_extension_detectors_20Dec.md sha256 bacf8a7bfac211fbf8475b2dec7f90d6e73ce6d924979162617d873e3c070d37
+kernel sources (common+lumina+raglens+raglens_fit bodies, concatenated) sha256 fca1553d3514430be80b2a5161cdfdd1e63767005d3bc457359397efcf769774
+TPA runner runs/tpa/run_tpa.py sha256 fda7eabed752d620aa74b9613b78066373ef2743984433621b854ed6e44cec49

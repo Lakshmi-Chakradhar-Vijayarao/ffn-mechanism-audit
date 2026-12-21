@@ -1,0 +1,13 @@
+{
+ "7b": {
+  "model-00001-of-00002.safetensors": "66dec18c9f1705b9387d62f8485f4e7d871ca388718786737ed3c72dbfaac9fb",
+  "model-00002-of-00002.safetensors": "0fd6895090da1b2ccffdb93964847709a3b31e6b69fe7dc5a480dce37c811b1d",
+  "tokenizer.model": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347"
+ },
+ "13b": {
+  "model-00001-of-00003.safetensors": "091b64fcaeb36c6c1aaf8b5845881e2759bc69539a1a0203fa6b8fa79de89202",
+  "model-00002-of-00003.safetensors": "c4f6f6623b6d2135f9bb62898f0d7a0a8effcb6b232a477201372301cbb8aae4",
+  "model-00003-of-00003.safetensors": "afb6dda87233098f9583c78a15814c61215833e10a41eda19223a30b5450565e",
+  "tokenizer.model": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347"
+ }
+}

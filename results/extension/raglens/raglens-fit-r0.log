@@ -1,0 +1,159 @@
+[{"stream_name":"stdout","time":44.211913154,"data":"features (5215, 131072) float16\n"}
+,{"stream_name":"stdout","time":44.453412617,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":44.810898377,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":174.822739999,"data":"fit R0 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":175.063948899,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":175.146387024,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":304.440300335,"data":"fit R1 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":304.679118221,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":304.761047356,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":434.848681057,"data":"fit R2 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":435.089402701,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":435.178497587,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":562.041749426,"data":"fit R3 n_train 2515 2.1 min\n"}
+,{"stream_name":"stdout","time":562.278759376,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":562.367785599,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":690.647197743,"data":"fit R4 n_train 2515 2.1 min\n"}
+,{"stream_name":"stdout","time":690.894724516,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":690.974451524,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":820.079440094,"data":"fit R5 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":820.31987358,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":820.409600171,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":948.249040936,"data":"fit R6 n_train 2515 2.1 min\n"}
+,{"stream_name":"stdout","time":948.487982937,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":948.580632928,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":1076.356093873,"data":"fit R7 n_train 2515 2.1 min\n"}
+,{"stream_name":"stdout","time":1076.602672989,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":1076.694759813,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":1210.442283071,"data":"fit R8 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":1210.682451793,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":1210.769964152,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":1343.329702152,"data":"fit R9 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":1343.577197541,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":1343.661560954,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":1473.230884442,"data":"fit R10 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":1473.481472845,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":1473.565889793,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":1602.961788546,"data":"fit R11 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":1603.206947446,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":1603.295739295,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":1733.574689428,"data":"fit R12 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":1733.824431313,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":1733.914595446,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":1862.169572154,"data":"fit R13 n_train 2515 2.1 min\n"}
+,{"stream_name":"stdout","time":1862.421109177,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":1862.508621263,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":1991.558594761,"data":"fit R14 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":1991.814956192,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":1991.915175477,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":2120.656474089,"data":"fit R15 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":2120.919422111,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":2121.009524464,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":2253.938483581,"data":"fit R16 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":2254.192892798,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":2254.276884163,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":2382.972649446,"data":"fit R17 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":2383.23062043,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":2383.311461813,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":2512.07408024,"data":"fit R18 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":2512.331465555,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":2512.412039032,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":2640.928524283,"data":"fit R19 n_train 2515 2.1 min\n"}
+,{"stream_name":"stdout","time":2641.193940243,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":2641.284068608,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":2770.719643078,"data":"fit R20 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":2770.980658871,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":2771.062296276,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":2902.691515172,"data":"fit R21 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":2902.951133973,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":2903.043208924,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":3037.827586265,"data":"fit R22 n_train 2515 2.3 min\n"}
+,{"stream_name":"stdout","time":3038.087340846,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":3038.168884432,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":3166.39742895,"data":"fit R23 n_train 2515 2.1 min\n"}
+,{"stream_name":"stdout","time":3166.658602077,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":3166.740155127,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":3295.373311095,"data":"fit R24 n_train 2515 2.1 min\n"}
+,{"stream_name":"stdout","time":3295.63837085,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":3295.720695926,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":3427.166290711,"data":"fit R25 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":3427.430879319,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":3427.512302091,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":3556.776514442,"data":"fit R26 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":3557.044827324,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":3557.142527284,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":3691.100093451,"data":"fit R27 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":3691.363888883,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":3691.444065506,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":3824.319920421,"data":"fit R28 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":3824.582992739,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":3824.671132982,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":3958.837961257,"data":"fit R29 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":3959.109497075,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":3959.190548149,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":4090.892066529,"data":"fit R30 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":4091.164198645,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":4091.251489845,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":4218.340487195,"data":"fit R31 n_train 2515 2.1 min\n"}
+,{"stream_name":"stdout","time":4218.617456343,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":4218.706741754,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":4350.476615192,"data":"fit R32 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":4350.747428897,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":4350.835505715,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":4480.788462929,"data":"fit R33 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":4481.064161829,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":4481.145231415,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":4611.748045909,"data":"fit R34 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":4612.034827241,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":4612.122607787,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":4740.690704591,"data":"fit R35 n_train 2515 2.1 min\n"}
+,{"stream_name":"stdout","time":4740.978999749,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":4741.069598905,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":4870.343972929,"data":"fit R36 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":4870.624178903,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":4870.714107293,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":5000.239014882,"data":"fit R37 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":5000.518186097,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":5000.60452812,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":5129.122720648,"data":"fit R38 n_train 2515 2.1 min\n"}
+,{"stream_name":"stdout","time":5129.400949895,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":5129.488188628,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":5262.236847884,"data":"fit R39 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":5262.519140315,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":5262.600540554,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":5392.560762864,"data":"fit R40 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":5392.846754992,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":5392.935323241,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":5524.137108733,"data":"fit R41 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":5524.419782807,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":5524.501497856,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":5658.405024973,"data":"fit R42 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":5658.687062347,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":5658.776341635,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":5788.213545726,"data":"fit R43 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":5788.497569158,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":5788.589458836,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":5924.317400491,"data":"fit R44 n_train 2515 2.3 min\n"}
+,{"stream_name":"stdout","time":5924.607301389,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":5924.689128313,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":6053.379999935,"data":"fit R45 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":6053.673449328,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":6053.765598682,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":6188.588469405,"data":"fit R46 n_train 2515 2.3 min\n"}
+,{"stream_name":"stdout","time":6188.891685648,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":6188.982526672,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":6317.488928325,"data":"fit R47 n_train 2515 2.1 min\n"}
+,{"stream_name":"stdout","time":6317.786100401,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":6317.874896441,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":6448.172676895,"data":"fit R48 n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":6448.465997305,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":6448.553284977,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":6576.99944117,"data":"fit R49 n_train 2515 2.1 min\n"}
+,{"stream_name":"stdout","time":6577.066084325,"data":"FIT DONE R\n"}
+,{"stream_name":"stderr","time":6581.214249103,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":6581.21429881,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":6581.588418211,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":6581.588446964,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":6582.674241919,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":6584.054275555,"data":"[NbConvertApp] Writing 322269 bytes to __results__.html\n"}
+]

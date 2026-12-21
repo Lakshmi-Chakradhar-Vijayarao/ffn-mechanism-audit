@@ -1,0 +1,29 @@
+[{"stream_name":"stdout","time":68.407114112,"data":"features (17790, 131072) float16\n"}
+,{"stream_name":"stdout","time":68.725153457,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":79.189408705,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":151.69732625,"data":"fit S_llama n_train 2515 1.4 min\n"}
+,{"stream_name":"stdout","time":151.714909518,"data":"S_llama {'auroc_all_test': 0.8107180428415107, 'auroc_450': 0.831028761061947}\n"}
+,{"stream_name":"stdout","time":158.791346805,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":223.967917134,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":355.526516254,"data":"fit S_all n_train 15090 3.4 min\n"}
+,{"stream_name":"stdout","time":355.550202866,"data":"S_all {'auroc_all_test': 0.8907874033331906, 'auroc_450': 0.8446389064475348}\n"}
+,{"stream_name":"stdout","time":356.190278697,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":381.49670064,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":467.739278437,"data":"fit S_task_Summary n_train 4758 1.9 min\n"}
+,{"stream_name":"stdout","time":467.752059087,"data":"S_task_Summary {'auroc_all_test': 0.8452799919847952, 'auroc_450': 0.777714127686473, 'auroc_own_task_all_gens': 0.8377141086319585}\n"}
+,{"stream_name":"stdout","time":468.311025895,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":492.818870455,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":578.171448234,"data":"fit S_task_QA n_train 5034 1.8 min\n"}
+,{"stream_name":"stdout","time":578.184609881,"data":"S_task_QA {'auroc_all_test': 0.8189807049638138, 'auroc_450': 0.7617138116308471, 'auroc_own_task_all_gens': 0.8888597972972972}\n"}
+,{"stream_name":"stdout","time":578.79289146,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":603.95916444,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":687.097279554,"data":"fit S_task_Data2txt n_train 5298 1.8 min\n"}
+,{"stream_name":"stdout","time":687.110518332,"data":"S_task_Data2txt {'auroc_all_test': 0.7733266298538612, 'auroc_450': 0.7291205752212389, 'auroc_own_task_all_gens': 0.844145292937119}\n"}
+,{"stream_name":"stdout","time":687.128432599,"data":"FIT DONE main\n"}
+,{"stream_name":"stderr","time":690.383962513,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":690.383997893,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":690.619519756,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":690.619557506,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":691.438086096,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":692.447299726,"data":"[NbConvertApp] Writing 322271 bytes to __results__.html\n"}
+]

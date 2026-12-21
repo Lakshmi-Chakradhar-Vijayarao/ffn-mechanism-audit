@@ -1,0 +1,60 @@
+[{"stream_name":"stderr","time":16.348086779,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":16.348128366,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.34.4 which is incompatible.\n"}
+,{"stream_name":"stderr","time":16.348134189,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.34.4 which is incompatible.\n"}
+,{"stream_name":"stderr","time":16.348138079,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":16.34814178,"data":"diffusers 0.42.0 requires huggingface-hub\u003c3.0,\u003e=1.32.0, but you have huggingface-hub 0.34.4 which is incompatible.\n"}
+,{"stream_name":"stdout","time":22.433904644,"data":"python 3.13.16 torch 2.11.0+cu130 gpus [(7, 5), (7, 5)]\n"}
+,{"stream_name":"stderr","time":88.601370246,"data":"\rFetching 10 files:   0%|          | 0/10 [00:00\u003c?, ?it/s]\rFetching 10 files:  10%|█         | 1/10 [00:00\u003c00:02,  3.52it/s]\rFetching 10 files:  40%|████      | 4/10 [00:53\u003c01:26, 14.45s/it]\rFetching 10 files: 100%|██████████| 10/10 [00:53\u003c00:00,  5.36s/it]\n"}
+,{"stream_name":"stdout","time":138.718484118,"data":"llama weights + tokenizer.model: SHA-256 match Meta's\n"}
+,{"stream_name":"stderr","time":138.872286037,"data":"`torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":152.785862683,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":152.785906788,"data":"I0000 00:00:1797773768.418740       8 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":161.787603952,"data":"\rLoading checkpoint shards:   0%|          | 0/2 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:  50%|█████     | 1/2 [00:02\u003c00:02,  2.73s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:03\u003c00:00,  1.67s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:03\u003c00:00,  1.83s/it]\n"}
+,{"stream_name":"stderr","time":165.554639614,"data":"/kaggle/tmp/LUMINA/lumina.py:133: UserWarning: The use of `x.T` on tensors of dimension other than 2 to reverse their shape is deprecated and it will throw an error in a future release. Consider `x.mT` to transpose batches of matrices or `x.permute(*torch.arange(x.ndim - 1, -1, -1))` to reverse the dimensions of a tensor. (Triggered internally at /pytorch/aten/src/ATen/native/TensorShape.cpp:4480.)\n"}
+,{"stream_name":"stderr","time":165.554697036,"data":"  p_top_k[t] @ self.kernel(p_embed[t], p_embed[t], **kernel_kwargs) @ p_top_k[t].T\n"}
+,{"stream_name":"stdout","time":165.940387727,"data":"done 1/450  4.07s/resp  projected total 30.5 min  maxmem [11.1, 6.3]\n"}
+,{"stream_name":"stdout","time":173.775298464,"data":"done 5/450  2.38s/resp  projected total 17.9 min  maxmem [11.1, 6.3]\n"}
+,{"stream_name":"stdout","time":182.506408868,"data":"done 10/450  2.06s/resp  projected total 15.5 min  maxmem [11.1, 6.4]\n"}
+,{"stream_name":"stdout","time":207.447556856,"data":"done 25/450  1.82s/resp  projected total 13.7 min  maxmem [11.2, 6.8]\n"}
+,{"stream_name":"stdout","time":259.909533153,"data":"done 50/450  1.96s/resp  projected total 14.7 min  maxmem [11.3, 7.5]\n"}
+,{"stream_name":"stdout","time":341.040654088,"data":"done 100/450  1.79s/resp  projected total 13.4 min  maxmem [11.3, 10.4]\n"}
+,{"stream_name":"stdout","time":437.332022825,"data":"done 150/450  1.84s/resp  projected total 13.8 min  maxmem [11.3, 10.4]\n"}
+,{"stream_name":"stdout","time":541.26796179,"data":"done 200/450  1.90s/resp  projected total 14.2 min  maxmem [11.3, 10.4]\n"}
+,{"stream_name":"stdout","time":632.995646678,"data":"done 250/450  1.88s/resp  projected total 14.1 min  maxmem [11.3, 10.4]\n"}
+,{"stream_name":"stdout","time":738.88828275,"data":"done 300/450  1.92s/resp  projected total 14.4 min  maxmem [11.3, 10.4]\n"}
+,{"stream_name":"stdout","time":826.473532077,"data":"done 350/450  1.90s/resp  projected total 14.2 min  maxmem [11.3, 10.4]\n"}
+,{"stream_name":"stdout","time":904.779448334,"data":"done 400/450  1.86s/resp  projected total 13.9 min  maxmem [11.3, 10.4]\n"}
+,{"stream_name":"stdout","time":1004.819773404,"data":"done 450/450  1.87s/resp  projected total 14.0 min  maxmem [11.3, 10.4]\n"}
+,{"stream_name":"stderr","time":1004.903331754,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":1004.905004238,"data":"  File \"/kaggle/src/script.py\", line 150, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":1004.905021066,"data":"    main()\n"}
+,{"stream_name":"stderr","time":1004.905026327,"data":"    ~~~~^^\n"}
+,{"stream_name":"stderr","time":1004.905030814,"data":"  File \"/kaggle/src/script.py\", line 145, in main\n"}
+,{"stream_name":"stderr","time":1004.905036162,"data":"    json.dump({\"n\": len(R), \"auroc_450\": auc, \"published\": 0.7646, \"within_0.02\": abs(auc - 0.7646) \u003c= 0.02,\n"}
+,{"stream_name":"stderr","time":1004.905042393,"data":"    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1004.905047851,"data":"               \"lumina_commit\": LUMINA_COMMIT, \"llama\": [LLAMA_REPO, LLAMA_REV], \"dtype\": \"float16 weights; lm_head + embedding lookup outputs cast to float32\",\n"}
+,{"stream_name":"stderr","time":1004.905053535,"data":"               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1004.905058878,"data":"               \"transformers\": __import__(\"transformers\").__version__, \"torch\": torch.__version__},\n"}
+,{"stream_name":"stderr","time":1004.90506377,"data":"               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1004.905068788,"data":"              open(os.path.join(OUT, \"lumina_summary.json\"), \"w\"), indent=1)\n"}
+,{"stream_name":"stderr","time":1004.905073629,"data":"              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1004.905078189,"data":"  File \"/usr/lib/python3.13/json/__init__.py\", line 181, in dump\n"}
+,{"stream_name":"stderr","time":1004.905087317,"data":"    for chunk in iterable:\n"}
+,{"stream_name":"stderr","time":1004.905091075,"data":"                 ^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1004.905093958,"data":"  File \"/usr/lib/python3.13/json/encoder.py\", line 435, in _iterencode\n"}
+,{"stream_name":"stderr","time":1004.905097123,"data":"    yield from _iterencode_dict(o, _current_indent_level)\n"}
+,{"stream_name":"stderr","time":1004.905100033,"data":"  File \"/usr/lib/python3.13/json/encoder.py\", line 409, in _iterencode_dict\n"}
+,{"stream_name":"stderr","time":1004.905103533,"data":"    yield from chunks\n"}
+,{"stream_name":"stderr","time":1004.905108792,"data":"  File \"/usr/lib/python3.13/json/encoder.py\", line 442, in _iterencode\n"}
+,{"stream_name":"stderr","time":1004.905111894,"data":"    o = _default(o)\n"}
+,{"stream_name":"stderr","time":1004.905114834,"data":"  File \"/usr/lib/python3.13/json/encoder.py\", line 182, in default\n"}
+,{"stream_name":"stderr","time":1004.905128042,"data":"    raise TypeError(f'Object of type {o.__class__.__name__} '\n"}
+,{"stream_name":"stderr","time":1004.905130745,"data":"                    f'is not JSON serializable')\n"}
+,{"stream_name":"stderr","time":1004.905133232,"data":"TypeError: Object of type bool is not JSON serializable\n"}
+,{"stream_name":"stderr","time":1011.327954032,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1011.327992014,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1011.528584853,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1011.528608606,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1012.293178393,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1012.831061218,"data":"[NbConvertApp] Writing 325354 bytes to __results__.html\n"}
+]

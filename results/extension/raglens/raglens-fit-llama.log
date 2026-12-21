@@ -1,0 +1,13 @@
+[{"stream_name":"stdout","time":52.403978841,"data":"features (5215, 131072) float16\n"}
+,{"stream_name":"stdout","time":53.015407286,"data":"Extracting top 1000 key SAE features...\n"}
+,{"stream_name":"stdout","time":71.391103764,"data":"Fitting an additive model based on key SAE features...\n"}
+,{"stream_name":"stdout","time":186.897850849,"data":"fit S_llama n_train 2515 2.2 min\n"}
+,{"stream_name":"stdout","time":186.913633515,"data":"S_llama {'auroc_all_test': 0.8107180428415107, 'auroc_450': 0.831028761061947}\n"}
+,{"stream_name":"stdout","time":186.92211235,"data":"FIT DONE llama\n"}
+,{"stream_name":"stderr","time":190.373300347,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":190.373335284,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":190.639623865,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":190.639657651,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":191.562709282,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":192.679682913,"data":"[NbConvertApp] Writing 322272 bytes to __results__.html\n"}
+]
