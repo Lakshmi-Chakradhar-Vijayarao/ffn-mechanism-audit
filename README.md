@@ -1,8 +1,15 @@
 # FFN Mechanism Audit
 
-Code, cached results, and paper source for "Uninterpretable Nulls in
-Interpretability Intervention Studies: A Closed-Book Case Study and a Validity
-Checklist."
+Code, cached results and paper source for *When a Patching Null Is Not
+Evidence: A Closed-Book Case Study and a Validity Checklist for Activation
+Patching* (preprint, December 2026,
+[doi:10.5281/zenodo.25340590](https://doi.org/10.5281/zenodo.25340590)).
+Earlier title: "Uninterpretable Nulls in Interpretability Intervention Studies".
+
+This repository also holds the release-based audit code for *Auditing ReDeEP
+from Its Release* (preprint, December 2026,
+[doi:10.5281/zenodo.25340473](https://doi.org/10.5281/zenodo.25340473)), in
+`code/redeep_heldout_audit/`, `code/redeep_13b/` and `code/extension/`.
 
 The paper's thesis is methodological. It reports that a closed-book test of an
 FFN-vs-Attention hallucination asymmetry (analogous to ReDeEP's RAG-scoped
@@ -119,3 +126,7 @@ availability" section.
 Every number in the paper traces to a small, included `results/*.json` file.
 Open the relevant JSON directly rather than re-running the pipeline. The
 paper's Reproducibility map lists the script→JSON mapping for every claim.
+
+## License
+
+Code: Apache-2.0 (see `LICENSE`). Models and datasets used in the experiments remain under their own licences.
