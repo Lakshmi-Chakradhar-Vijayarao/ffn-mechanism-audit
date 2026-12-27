@@ -1,0 +1,169 @@
+{
+ "version": "0.13.0",
+ "n_items": 450,
+ "n_groups": 450,
+ "positive_rate": 0.46,
+ "grouped": true,
+ "warnings": [
+  "'task_type' base rate alone reaches 0.775: at least 80% of the detector's pooled AUROC above chance (0.788) is stratum identity",
+  "a cheap baseline (0.830) matches or beats the detector (0.788)",
+  "increment over the linear baseline is not distinguishable from zero (increment -0.002, permutation p = 0.769)"
+ ],
+ "settings": {
+  "families": [
+   "linear",
+   "spline",
+   "gbm"
+  ],
+  "n_seeds": 2,
+  "n_perm": 200,
+  "n_boot": 0,
+  "perm_strata": [
+   "task_type"
+  ],
+  "score_transform": "rank",
+  "rank_within": null,
+  "risk_bins": 0,
+  "null": "residual_gbm",
+  "perm_stop": 10,
+  "interval": "delong"
+ },
+ "detector_auc": 0.7881354247430469,
+ "detector_auc_ci": [
+  0.7427388596837944,
+  0.8277290897356686
+ ],
+ "baseline_auc": {
+  "task_type": 0.7756456134072881,
+  "log_words": 0.7590902765352577,
+  "n_chunks": 0.7152193793363949
+ },
+ "families": {
+  "linear": {
+   "baseline_auc": 0.829923858372597,
+   "plus_detector_auc": 0.8278264845629312,
+   "increment": -0.0020973738096657923
+  },
+  "spline": {
+   "baseline_auc": 0.8287807399455279,
+   "plus_detector_auc": 0.8264547424504483,
+   "increment": -0.002325997495079668
+  },
+  "gbm": {
+   "baseline_auc": 0.8221158625077036,
+   "plus_detector_auc": 0.8111270153674877,
+   "increment": -0.010988847140215974
+  }
+ },
+ "headline_family": "linear",
+ "baselines_combined_auc": 0.829923858372597,
+ "baselines_plus_detector_auc": 0.8278264845629312,
+ "increment": -0.0020973738096657923,
+ "increment_se": 0.003561173427849137,
+ "increment_ci": [
+  -0.009077145526006698,
+  0.004882397906675114
+ ],
+ "increment_ci_note": "clustered DeLong interval on seed-averaged out-of-fold predictions; coverage validated in simulation (0.905-0.965); decides the primary verdict",
+ "null_score_model": "gbm",
+ "detector_r2_from_baselines": 0.6360613721568287,
+ "increment_seed0": -0.004840858034631523,
+ "increment_perm_p": 0.7692307692307693,
+ "n_perm_drawn": 13,
+ "null_summary": {
+  "observed": -0.004840858034631523,
+  "mean": -0.0023818153179398973,
+  "sd": 0.004117618406978625,
+  "q025": -0.009773165543428598,
+  "q975": 0.005115206457128046,
+  "min": -0.010745313214449048,
+  "max": 0.007345778413948012,
+  "exceedances": 10
+ },
+ "strata": {
+  "task_type": {
+   "within": {
+    "Data2txt": {
+     "n": 150,
+     "positive_rate": 0.92,
+     "detector_auc": 0.6714975845410628,
+     "detector_auc_ci": [
+      0.5070336518718299,
+      0.8277619530570847
+     ]
+    },
+    "QA": {
+     "n": 150,
+     "positive_rate": 0.24,
+     "detector_auc": 0.5272904483430799,
+     "detector_auc_ci": [
+      0.4159295313594918,
+      0.6340510840809753
+     ]
+    },
+    "Summary": {
+     "n": 150,
+     "positive_rate": 0.22,
+     "detector_auc": 0.5485625485625486,
+     "detector_auc_ci": [
+      0.4264433477443609,
+      0.6633736018951759
+     ]
+    }
+   },
+   "base_rate_only_auc": 0.7747808194668098
+  }
+ },
+ "adds_information": false,
+ "gain": -0.0020973738096657923,
+ "gain_ci": {
+  "level": 0.95,
+  "lower": -0.009077145526006698,
+  "upper": 0.004882397906675114,
+  "method": "delong"
+ },
+ "incremental_prediction": {
+  "question": "does the score improve held-out prediction beyond the declared baselines, under the declared model families?",
+  "verdict": "INCONCLUSIVE",
+  "reason": "95% interval [-0.009, +0.005] includes the minimum gain +0.000",
+  "criterion": "lower 95% bound > minimum_gain",
+  "minimum_gain": 0.0,
+  "interval_validated": true
+ },
+ "conditional_information": {
+  "question": "does the score carry information about the label beyond the baselines?",
+  "status": "experimental",
+  "adds_information": false,
+  "p": 0.7692307692307693,
+  "note": "permutation test of conditional independence; false flags exceed the nominal rate when a baseline's effect varies across categories or the score is an XOR-like or higher-order function of the baselines (docs/prereg/PREREG_DIAG.md); not used for any verdict or gate"
+ },
+ "statistical_preset": {
+  "name": "custom",
+  "seeds": 2,
+  "n_perm": 200,
+  "perm_stop": 10,
+  "interval": "delong",
+  "null": "residual_gbm",
+  "families": [
+   "linear",
+   "spline",
+   "gbm"
+  ]
+ },
+ "validity": {
+  "status": "within_validated_range",
+  "reasons": [],
+  "notes": [],
+  "envelope": {
+   "min_groups": 60,
+   "min_minority_class": 30,
+   "max_baseline_columns": 10,
+   "max_group_size": 40,
+   "largest_calibrated_rows": 10000,
+   "outcomes": [
+    "binary",
+    "ordinal (3-10 integer levels)"
+   ]
+  }
+ }
+}

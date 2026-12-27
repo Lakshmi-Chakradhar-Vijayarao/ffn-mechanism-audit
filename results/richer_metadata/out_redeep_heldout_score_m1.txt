@@ -1,0 +1,24 @@
+baseline-increment 0.13.0
+PRIMARY  held-out gain beyond the baselines: +0.027 AUROC, 95% CI [+0.004, +0.051]  ->  PASS
+         (lower 95% bound +0.004 > minimum gain +0.000)
+SECONDARY (experimental)  conditional-information test: p = 0.015, adds_information = true  [not used for any verdict]
+items 450  groups 450  positive rate 0.502
+detector AUROC            0.739 [0.694, 0.785]
+baseline task_type         0.674  (linear, alone)
+baseline log_words         0.575  (linear, alone)
+baseline n_chunks          0.548  (linear, alone)
+baseline tXlw_Data2txt     0.700  (linear, alone)
+baseline tXnc_Data2txt     0.702  (linear, alone)
+baseline tXlw_QA           0.562  (linear, alone)
+baseline tXnc_QA           0.566  (linear, alone)
+baseline tXlw_Summary      0.578  (linear, alone)
+baseline tXnc_Summary      0.584  (linear, alone)
+family linear  baselines 0.728  + detector 0.756  increment +0.027  <- headline (best baselines-only AUROC)
+family spline  baselines 0.718  + detector 0.739  increment +0.021
+family gbm     baselines 0.726  + detector 0.722  increment -0.004
+details: increment (linear) +0.027  perm p=0.015  adds_information=true
+  interval [0.004, 0.051]  (clustered DeLong interval on seed-averaged out-of-fold predictions; coverage validated in simulation (0.905-0.965); decides the primary verdict)
+stratum 'task_type': base rate alone 0.674
+  Data2txt             n=150   pos=0.82  detector AUROC 0.413 [0.291, 0.530]
+  QA                   n=150   pos=0.35  detector AUROC 0.586 [0.488, 0.679]
+  Summary              n=150   pos=0.34  detector AUROC 0.623 [0.525, 0.712]

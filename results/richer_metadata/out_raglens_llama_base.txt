@@ -1,0 +1,18 @@
+baseline-increment 0.13.0
+PRIMARY  held-out gain beyond the baselines: +0.092 AUROC, 95% CI [+0.059, +0.124]  ->  PASS
+         (lower 95% bound +0.059 > minimum gain +0.000)
+SECONDARY (experimental)  conditional-information test: p = 0.005, adds_information = true  [not used for any verdict]
+items 450  groups 450  positive rate 0.502
+detector AUROC            0.831 [0.791, 0.866]
+baseline task_type         0.674  (linear, alone)
+baseline log_words         0.575  (linear, alone)
+baseline n_chunks          0.548  (linear, alone)
+family linear  baselines 0.726  + detector 0.824  increment +0.098
+family spline  baselines 0.729  + detector 0.820  increment +0.092  <- headline (best baselines-only AUROC)
+family gbm     baselines 0.727  + detector 0.813  increment +0.086
+details: increment (spline) +0.092  perm p=0.005  adds_information=true
+  interval [0.059, 0.124]  (clustered DeLong interval on seed-averaged out-of-fold predictions; coverage validated in simulation (0.905-0.965); decides the primary verdict)
+stratum 'task_type': base rate alone 0.674
+  Data2txt             n=150   pos=0.82  detector AUROC 0.805 [0.712, 0.885]
+  QA                   n=150   pos=0.35  detector AUROC 0.723 [0.631, 0.810]
+  Summary              n=150   pos=0.34  detector AUROC 0.746 [0.669, 0.823]

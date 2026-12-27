@@ -1,0 +1,21 @@
+baseline-increment 0.13.0
+PRIMARY  held-out gain beyond the baselines: -0.002 AUROC, 95% CI [-0.009, +0.005]  ->  INCONCLUSIVE
+         (95% interval [-0.009, +0.005] includes the minimum gain +0.000)
+SECONDARY (experimental)  conditional-information test: p = 0.769, adds_information = false  [not used for any verdict]
+items 450  groups 450  positive rate 0.460
+detector AUROC            0.788 [0.743, 0.828]
+baseline task_type         0.776  (linear, alone)
+baseline log_words         0.759  (linear, alone)
+baseline n_chunks          0.715  (linear, alone)
+family linear  baselines 0.830  + detector 0.828  increment -0.002  <- headline (best baselines-only AUROC)
+family spline  baselines 0.829  + detector 0.826  increment -0.002
+family gbm     baselines 0.822  + detector 0.811  increment -0.011
+details: increment (linear) -0.002  perm p=0.769  adds_information=false
+  interval [-0.009, 0.005]  (clustered DeLong interval on seed-averaged out-of-fold predictions; coverage validated in simulation (0.905-0.965); decides the primary verdict)
+stratum 'task_type': base rate alone 0.775
+  Data2txt             n=150   pos=0.92  detector AUROC 0.671 [0.507, 0.828]
+  QA                   n=150   pos=0.24  detector AUROC 0.527 [0.416, 0.634]
+  Summary              n=150   pos=0.22  detector AUROC 0.549 [0.426, 0.663]
+WARNING: 'task_type' base rate alone reaches 0.775: at least 80% of the detector's pooled AUROC above chance (0.788) is stratum identity
+WARNING: a cheap baseline (0.830) matches or beats the detector (0.788)
+WARNING: increment over the linear baseline is not distinguishable from zero (increment -0.002, permutation p = 0.769)

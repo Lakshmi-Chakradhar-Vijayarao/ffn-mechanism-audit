@@ -1,0 +1,443 @@
+[
+ [
+  "Detecting Contextual Hallucinations by Pooling and Probing Attention-Head Outputs",
+  2026,
+  {
+   "ArXiv": "2612.34434",
+   "DOI": "10.48550/arxiv.2612.34434",
+   "CorpusId": 298397287
+  },
+  [
+   "We compare HeadAxis with ReDeEP (Sun et al., 2025), NoVo (Ho et al., 2025), TPA (Lu et al., 2026), TSV (Park et al., 2025), Lookback Lens (Chuang et al., 2024), SAPLMA (Azaria & Mitchell, 2023), RAGLens (Xiong et al., 2026), ITI (Li et al., 2023), and PoolingE (CH-Wang et al., 2024)."
+  ],
+  []
+ ],
+ [
+  "Reassessing the value of explainable AI (XAI) in medicine: Current and future perspective",
+  2026,
+  {
+   "ArXiv": "2612.26658",
+   "DOI": "10.48550/arxiv.2612.26658",
+   "CorpusId": 297774248
+  },
+  [
+   "Mechanistic explainability approaches can also inform targeted interventions leading for example to improved factual responses in comparisons on RAG benchmarks 56 ."
+  ],
+  []
+ ],
+ [
+  "A comprehensive survey of RAG hallucination mitigation: an architecture-aware analysis of retrieval, fusion and generation failures",
+  2026,
+  {
+   "DOI": "10.1007/s10844-026-01093-0",
+   "CorpusId": 296577390
+  },
+  [
+   "The effects reported across key generation-side approaches vary considerably, each mea - sured on the benchmark(s) used by its original authors: SELF-RAG (Asai et al., 2024) improves citation precision and reduces hallucination rate relative to a non-reflective RAG baseline on TriviaQA, PopQA, and PubHealth; SelfCheckGPT (Manakul et al., 2023) reports strong AUROC for hallucination detection on WikiBio without requiring model-internal access; Context-Faithful Prompting (Zhou et al., 2023) strengthens attention to retrieved context relative to standard prompting; LRP4RAG (Hu et al., 2024) reports strong hallucination-detection performance on HotpotQA and Natural Questions, plus a token-level explanation of the flagged span; and ReDeEP (Sun et al., 2025 ) detects parametric\u2013 context conflicts before hallucinated tokens are committed to output.",
+   "Can a lightweight surrogate model, distilled from an expensive mechanistic-interpret-ability faithfulness detector such as LRP4RAG (Hu et al., 2024) or ReDeEP (Sun et al., 2025), recover most of the detection accuracy at inference-time latency comparable to a single forward pass?"
+  ],
+  []
+ ],
+ [
+  "KEIR @ CIKM 2026: The Third Workshop on Knowledge-Enhanced Information Retrieval",
+  2026,
+  {
+   "DOI": "10.1145/3799682.3839291",
+   "CorpusId": 295420613
+  },
+  [
+   "\u2022 Evaluation methodologies for knowledge-enhanced IR, including carbon-aware accuracy [26], uncertainty quantification [32, 36], interpretability [28, 34], attribution [6], and bias and fairness [19, 37]."
+  ],
+  []
+ ],
+ [
+  "Behavioral Probes for Information Flow in LLM Swarms",
+  2026,
+  {
+   "ArXiv": "2610.25966",
+   "DBLP": "journals/corr/abs-2610-25966",
+   "DOI": "10.48550/arXiv.2610.25966",
+   "CorpusId": 293799806
+  },
+  [
+   "Concretely, we use Parametric Knowledge Score (PKS) and External Context Score (ECS), originally developed for single-model hallucination analysis [28], as one concrete but non-unique instantiation of such behavioral probes.",
+   "We adopt the Parametric Knowledge Score (PKS) from ReDeEP [28]."
+  ],
+  []
+ ],
+ [
+  "What LLMs Do in the Shadows: Reading Context Reliance from the Unembedding Dark Space",
+  2026,
+  {
+   "ArXiv": "2610.23182",
+   "DBLP": "journals/corr/abs-2610-23182",
+   "DOI": "10.48550/arXiv.2610.23182",
+   "CorpusId": 293546521
+  },
+  [
+   "Crucially, D ARK L ENS consistently surpasses both ReDeEP and LUMINA across all six models on XSum.",
+   "However, the way these methods measure context reliance introduces non-negligible overhead: ReDeEP (Sun et al., 2025) aggregates context representations at-Table 4: Subspace ablation for \u2212 DMR (AUROC, mean \u00b1 std over 5 runs)."
+  ],
+  []
+ ],
+ [
+  "Rethinking Knowledge Retrieval for Generation: A Survey on RAG Architectures and Applications",
+  2026,
+  {
+   "DBLP": "journals/corr/abs-2610-01936",
+   "ArXiv": "2610.01936",
+   "DOI": "10.48550/arXiv.2610.01936",
+   "CorpusId": 292525285
+  },
+  [
+   "Developing metrics for fine-grained hallucination detection and evaluating models in ambiguous or noisy retrieval conditions will be critical for ensuring robust, explainable, and trustworthy RAG deployments [321], [322]."
+  ],
+  []
+ ],
+ [
+  "Evidence-Aligned Entity Verification for Hallucination Detection in Retrieval-Augmented Generation",
+  2026,
+  {
+   "DBLP": "journals/corr/abs-2609-08267",
+   "ArXiv": "2609.08267",
+   "DOI": "10.18653/v1/2026.findings-acl.1477",
+   "CorpusId": 289819534
+  },
+  [
+   "5-7B (Yang et al., 2024), LLaMA2-7B (Touvron et al., 2023), and LLaMA2-13B (Touvron et al., 2023) and compared against multiple strong hallucination detection baselines, including SelfCheckGPT (Manakul et al., 2023), Semantic Entropy (Kuhn et al., 2023), LLM-Check (Sriramanan et al., 2024), EarlyDe-tect (Snyder et al., 2024), NoVo (Ho et al., 2025), RAGAS (Es et al., 2024), RefChecker (Hu et al., 2024), ReDEeP (Sun et al., 2025), TSV (Park et al., 2025), Linear Probe (Duan et al., 2024), and Halo-Scope (Du et al., 2024).",
+   "ReDeEP leverages mechanistic interpretability to disentangle parametric and contextual knowledge contributions (Sun et al., 2025), while RAGTruth establishes evaluation infrastructure with fine-grained annotations (Niu et al., 2024)."
+  ],
+  []
+ ],
+ [
+  "LightweightRAG: A Statistically Validated, Training-Free Hybrid Retrieval-Augmented Generation Framework for Hallucination Reduction on CPU-Only Infrastructure",
+  2026,
+  {
+   "DOI": "10.1109/ICSIT70359.2026.11765393",
+   "CorpusId": 295845413
+  },
+  [
+   "\u2026Blended RAG [10] corroborates the hybrid sparse-dense design; RAGTruth [11], Lynx [12], and Luna [13] offer lightweight evaluation protocols; ReDeEp [14] localizes RAG hallucination mechanistically; and Tamber et al. [15] confirm Exact-Match-style scoring remains an imperfect but widely used proxy."
+  ],
+  []
+ ],
+ [
+  "Spectral Head Screening and Distributed Evidence Tracing for Fine-Grained Hallucination Detection in Retrieval-Augmented Generation",
+  2026,
+  {
+   "DOI": "10.1109/CCRIS71163.2026.11721879",
+   "CorpusId": 292905763
+  },
+  [
+   "For consistency, their scores are taken from the official ReDeEP evaluation under matching generators, dataset, and chunk construction [8].",
+   "We adopt the ReDeEP preprocessing protocol [8]."
+  ],
+  []
+ ],
+ [
+  "When Context Bites: Detecting RAG Poisoning via Document-Level Attention Collapse",
+  2026,
+  {
+   "DBLP": "conf/sigir/RenZFLCL26",
+   "ArXiv": "2608.06947",
+   "DOI": "10.1145/3805712.3809904",
+   "CorpusId": 290218311
+  },
+  [
+   "D-SCAN consistently outperforms both generalized LLM-based detectors and specialized detection methods."
+  ],
+  []
+ ],
+ [
+  "Temporal Multi-Signal Fusion for Token-Level Hallucination Detection",
+  2026,
+  {
+   "ArXiv": "2608.18115",
+   "DBLP": "journals/corr/abs-2608-18115",
+   "DOI": "10.48550/arXiv.2608.18115",
+   "CorpusId": 291217621
+  },
+  [
+   "ReDeEP (Sun et al., 2024) extracts proxy model activations and achieves 0.733 AUC on RAGTruth."
+  ],
+  []
+ ],
+ [
+  "Rethinking Evaluation for LLM Hallucination Detection: A Desiderata, A New RAG-based Benchmark, New Insights",
+  2026,
+  {
+   "DBLP": "conf/acl/ChenPGWA26",
+   "ArXiv": "2605.11330",
+   "DOI": "10.18653/v1/2026.acl-long.680",
+   "CorpusId": 288255976
+  },
+  [
+   "We evaluate ReDeEP on T RIVIA + and RAGTruth with both LLaMA-2-7B and 13B back-bones (more details in Appendix A.8)."
+  ],
+  []
+ ],
+ [
+  "Knowing but Not Correcting: Routine Task Requests Suppress Factual Correction in LLMs",
+  2026,
+  {
+   "DBLP": "journals/corr/abs-2605-05957",
+   "ArXiv": "2605.05957",
+   "DOI": "10.48550/arXiv.2605.05957",
+   "CorpusId": 288014626
+  },
+  [
+   "We evaluate eight full-attention layers (3, 7, 11, 15, 19, 23, 27, 31) at fixed \u03b1 =10 on a 20-sample subset."
+  ],
+  []
+ ],
+ [
+  "Detecting Hallucinations in Large Language Models via Internal Attention Divergence Signals",
+  2026,
+  {
+   "DBLP": "journals/corr/abs-2605-05025",
+   "ArXiv": "2605.05025",
+   "DOI": "10.18653/v1/2026.acl-srw.6",
+   "CorpusId": 287988732
+  },
+  [
+   "\u2026uncertainty measures, such as semantic entropy (Farquhar et al., 2024), SelfCheckGPT (Manakul et al., 2023), and other baselines (Ren et al., 2022; Sun et al., 2024; Fadeeva et al., 2024; Sriramanan et al., 2024; Du et al., 2024; Chen et al., 2024), our method provides a stronger AUROC signal,\u2026"
+  ],
+  []
+ ],
+ [
+  "From Retinal Evidence to Safe Decisions: RETINA-SAFE and ECRT for Hallucination Risk Triage in Medical LLMs",
+  2026,
+  {
+   "DBLP": "journals/corr/abs-2604-05348",
+   "ArXiv": "2604.05348",
+   "DOI": "10.48550/arXiv.2604.05348",
+   "CorpusId": 287208116
+  },
+  [
+   "We include Focus [16], Eigen-Score and INSIDE [2], SelfCheckGPT [10], RefChecker [9], ReDeEP [14], LM-Polygraph-lite estimators [6], and adapted supervised baselines (FactoScope [8], UQ Heads [13], and Lookback Lens [3])."
+  ],
+  []
+ ],
+ [
+  "INTRYGUE: Induction-Aware Entropy Gating for Reliable RAG Uncertainty Estimation",
+  2026,
+  {
+   "ArXiv": "2603.21607",
+   "DBLP": "journals/corr/abs-2603-21607",
+   "DOI": "10.48550/arXiv.2603.21607",
+   "CorpusId": 286765924
+  },
+  [
+   "\u20262024) proposes comparing representations of external and parametric knowledge using layer-wise relevance propagation (Bach et al., 2015), while (Sun et al., 2025; Tan et al.) suggest that hallucinations occur when feedforward layers overemphasize parametric knowledge in the residual stream,\u2026",
+   "\u2022 For a fair comparison with other baselines and our INTRYGUE score, the hyperparameters for the ReDeEP method were selected using response-wise labels (instead of token-wise labels, as proposed in the original paper)."
+  ],
+  []
+ ],
+ [
+  "Empirical Analysis of Confidence and Semantic Fidelity in Retrieval-Augmented Generation: Understanding Hallucination Patterns Across Domains",
+  2026,
+  {
+   "DOI": "10.1109/ICASST68917.2026.11484152",
+   "CorpusId": 287736077
+  },
+  [
+   "Comparative evaluation against methods like SERe-DeEP [18], ReDeEP [19], and RAG-HAT [20] would establish effectiveness."
+  ],
+  []
+ ],
+ [
+  "QuaRUM: qualitative data analysis-based retrieval-augmented UML domain model from requirements documents",
+  2026,
+  {
+   "DBLP": "journals/ase/ShahHBM26",
+   "DOI": "10.1007/s10515-025-00587-5",
+   "CorpusId": 284552565
+  },
+  [
+   "Unlike existing studies, our pipeline enables grounded and reproducible model generation by minimizing speculative outputs and reducing the subjectivity and effort inherent in manual qualitative analysis.",
+   "This iterative loop follows the constant-comparative tradition in manual QDA, where codes and categories are refined through repeated comparison and memoing (Kaufmann and Riehle 2019; Kaufmann et al. 2021)."
+  ],
+  []
+ ],
+ [
+  "FACTUM: Mechanistic Detection of Citation Hallucination in Long-Form RAG",
+  2026,
+  {
+   "DBLP": "conf/ecir/DassenKMYLKMD26",
+   "ArXiv": "2601.05866",
+   "DOI": "10.48550/arXiv.2601.05866",
+   "CorpusId": 284596931
+  },
+  [
+   "Our primary comparison is a re-implementation of the mechanistic scores from ReDeEP: the External Context Score (ECS) and the Parametric Knowledge Score (PKS) [47]."
+  ],
+  []
+ ],
+ [
+  "Toward Faithful Retrieval-Augmented Generation with Sparse Autoencoders",
+  2025,
+  {
+   "DBLP": "journals/corr/abs-2512-08892",
+   "ArXiv": "2512.08892",
+   "DOI": "10.48550/arXiv.2512.08892",
+   "CorpusId": 283711885
+  },
+  [
+   "We also include a fine-tuning baseline, \u201cLlama2-13B(LR)\u201d, following existing work (Sun et al., 2025).",
+   "We compare RAGLens with representative detectors based on (i) prompt engineering (e.g., Friel & Sanyal, 2023), (ii) model uncertainty (e.g., Manakul et al., 2023), or (iii) LLM internal representations (e.g., Sun et al., 2025)."
+  ],
+  []
+ ],
+ [
+  "Detecting Hallucinations in Graph Retrieval-Augmented Generation via Attention Patterns and Semantic Alignment",
+  2025,
+  {
+   "DBLP": "journals/corr/abs-2512-09148",
+   "ArXiv": "2512.09148",
+   "DOI": "10.48550/arXiv.2512.09148",
+   "CorpusId": 283721906
+  },
+  [
+   "Following established practice in mechanistic analysis [18, 19], we use pre-retrieved sub-graphs to isolate knowledge processing from retrieval effects."
+  ],
+  []
+ ],
+ [
+  "TPA: Next Token Probability Attribution for Detecting Hallucinations in RAG",
+  2025,
+  {
+   "ArXiv": "2512.07515",
+   "DBLP": "conf/acl/LuLLZ26",
+   "DOI": "10.18653/v1/2026.acl-long.1159",
+   "CorpusId": 283693897
+  },
+  [
+   "To ensure a fair comparison, we utilize the public RAG hallucination benchmark established by Sun et al. (2025).",
+   "TPA trails baselines (e.g., ReDeEP) on Llama2-7B, but becomes stronger as model capacity increases: it secures significant Rank-1 performance on Llama2-13B and the best F1 on Llama3-8B."
+  ],
+  []
+ ],
+ [
+  "Evaluating Retrieval-Augmented Generation Variants for Clinical Decision Support: Hallucination Mitigation and Secure On-Premises Deployment",
+  2025,
+  {
+   "DOI": "10.3390/electronics14214227",
+   "CorpusId": 282623530
+  },
+  [
+   "Research studies demonstrate that hallucinations occur primarily when the model utilizes its internal parametric knowledge over evidence retrieval and ReDeEP reduces hallucination rates in benchmarks by half through its method of adjusting attention weights [8]."
+  ],
+  []
+ ],
+ [
+  "LLM Microscope: What Model Internals Reveal About Answer Correctness and Context Utilization",
+  2025,
+  {
+   "DBLP": "journals/corr/abs-2510-04013",
+   "ArXiv": "2510.04013",
+   "DOI": "10.48550/arXiv.2510.04013",
+   "CorpusId": 281842581
+  },
+  [
+   "To quantify the utilization of parametric knowledge, we use the Parametric Knowledge Score (PKS) from Sun et al. (2025), which measures how much the feedforward networks (FFN) contribute to the activations."
+  ],
+  []
+ ],
+ [
+  "LUMINA: Detecting Hallucinations in RAG System with Context-Knowledge Signals",
+  2025,
+  {
+   "ArXiv": "2509.21875",
+   "DBLP": "journals/corr/abs-2509-21875",
+   "DOI": "10.48550/arXiv.2509.21875",
+   "CorpusId": 281659141
+  },
+  [
+   "Baseline of this category is ReDeEP (Sun et al., 2025b)."
+  ],
+  []
+ ],
+ [
+  "Representation-based Broad Hallucination Detectors Fail to Generalize Out of Distribution",
+  2025,
+  {
+   "DBLP": "journals/corr/abs-2509-19372",
+   "ArXiv": "2509.19372",
+   "DOI": "10.48550/arXiv.2509.19372",
+   "CorpusId": 281505808
+  },
+  [
+   "ReDeEP \u2019s evaluation focuses exclusively on the performance across all three subtasks in the RAGTruth dataset.",
+   "In many cases, linear classifiers trained on model activations match or even outperform more complex methods like ReDeEP , SAPLMA or SAE-based classifiers."
+  ],
+  []
+ ],
+ [
+  "Attributing Response to Context: A Jensen-Shannon Divergence Driven Mechanistic Study of Context Attribution in Retrieval-Augmented Generation",
+  2025,
+  {
+   "ArXiv": "2505.16415",
+   "DBLP": "journals/corr/abs-2505-16415",
+   "DOI": "10.48550/arXiv.2505.16415",
+   "CorpusId": 278788973
+  },
+  [
+   "Compared to [24] focusing on locating sources which leads to hallucinations, our proposed ARC-JSD can be regarded as a complementary method to locate citations within context segments and analyse attentions and MLPs, which causes RAG LLMs to generate a correct response."
+  ],
+  []
+ ],
+ [
+  "Hallucination Detection in LLMs with Topological Divergence on Attention Graphs",
+  2025,
+  {
+   "DBLP": "conf/acl/BazarovaVYSEPBP26",
+   "ArXiv": "2504.10063",
+   "DOI": "10.18653/v1/2026.acl-long.704",
+   "CorpusId": 277780368
+  },
+  [
+   "For a comprehensive comparison with Re-DEEP (Sun et al., 2025), which was evaluated on the entire RAGTruth dataset in the original paper, we conducted this evaluation of TOHA under the same conditions.",
+   "As shown in Table 7, TOHA not only outperforms ReDEEP but also demonstrates greater robustness to data distribution shifts, exhibiting less significant performance degradation on separate benchmarks of RAGTruth (Tables 1-2)."
+  ],
+  []
+ ],
+ [
+  "Grounding or Lexical Overlap? A Matched-Pair Study of Internals-Based Faithfulness Probes",
+  2026,
+  {
+   "DOI": "10.18653/2026.groundlm-1.14",
+   "CorpusId": 295542159
+  },
+  [
+   "We in-terrogate this recipe family rather than any single system: we probe a representative mass-mean direction rather than reproducing a specific observer-model detector, so our negatives bound this synthetic axis (\u00a75.4), not stronger internals detectors such as ReDeEP (Sun et al., 2025), which we do not test.",
+   "Probes can detect knowledge conflict and predict which source a model follows (Zhao et al., 2024; Sun et al., 2025; Brink et al., 2026), decoding-time interventions can steer a model toward the context (Shi et al., 2024), and benchmarks such as FaithEval (Ming et al., 2025) score\u2026"
+  ],
+  []
+ ],
+ [
+  "Turbulence Is Not What You Need to Detect Hallucinations",
+  2026,
+  {
+   "DOI": "10.21203/rs.3.rs-10307836/v1",
+   "CorpusId": 297384032
+  },
+  [
+   "The detectors we use as comparators are standard interpretability tools: attribution patching in its AtP* form [26], ReDeEP [42], and ICR [45], which measures the balance between attention and multilayer-perceptron (MLP) writes."
+  ],
+  []
+ ],
+ [
+  "SPAD: Seven-Source Token Probability Attribution with Syntactic Aggregation for Detecting Hallucinations in RAG",
+  2025,
+  {
+   "DBLP": "journals/corr/abs-2512-07515",
+   "DOI": "10.48550/arXiv.2512.07515",
+   "CorpusId": 284964802
+  },
+  [
+   "To ensure a fair comparison with the benchmark established by (Sun et al., 2025), we strictly adhere to their experimental setting, which relies exclusively on a curated test set of 100 samples.",
+   "For the Llama2-7B model, while simpler baselines like ReDeEP yield a slightly higher F1-score, our method retains the highest AUC (0.6514)."
+  ],
+  []
+ ]
+]
