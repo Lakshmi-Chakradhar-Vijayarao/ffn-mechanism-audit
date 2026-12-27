@@ -1,0 +1,4 @@
+check 10:475 crit 0.652421 stored 0.652421 match True
+check 8:21 crit 0.708333 stored 0.708333 match True
+8:575 MDE 0.6698 alpha 0.0498 power@0.60 0.249 power@0.65 0.434
+30:575 MDE 0.5891 alpha 0.0499 power@0.60 0.587 power@0.65 0.883
