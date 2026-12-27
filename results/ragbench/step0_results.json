@@ -1,0 +1,134 @@
+{
+ "gate": "GATE_second_benchmark_27Dec.md",
+ "step": 0,
+ "n_total": 11802,
+ "n_counted": 11802,
+ "generation_models": {
+  "claude-3-haiku-20240307": 4866,
+  "gpt-3.5-turbo-0125": 4356,
+  "HAGRID": 1318,
+  "gpt-3.5-turbo-1106": 1059,
+  "ExpertQA": 203
+ },
+ "annotating_models": {
+  "gpt-4-turbo-2024-04-09": 10743,
+  "gpt-4o": 1059
+ },
+ "per_subset": [
+  {
+   "group": "covidqa",
+   "n": 246,
+   "n_hall": 39,
+   "rate": 0.15853658536585366,
+   "n_supported": 207,
+   "counted": true,
+   "I2_flag_rate_outside_0.03_0.6": false
+  },
+  {
+   "group": "cuad",
+   "n": 510,
+   "n_hall": 38,
+   "rate": 0.07450980392156863,
+   "n_supported": 472,
+   "counted": true,
+   "I2_flag_rate_outside_0.03_0.6": false
+  },
+  {
+   "group": "delucionqa",
+   "n": 184,
+   "n_hall": 12,
+   "rate": 0.06521739130434782,
+   "n_supported": 172,
+   "counted": true,
+   "I2_flag_rate_outside_0.03_0.6": false
+  },
+  {
+   "group": "emanual",
+   "n": 132,
+   "n_hall": 14,
+   "rate": 0.10606060606060606,
+   "n_supported": 118,
+   "counted": true,
+   "I2_flag_rate_outside_0.03_0.6": false
+  },
+  {
+   "group": "expertqa",
+   "n": 203,
+   "n_hall": 108,
+   "rate": 0.5320197044334976,
+   "n_supported": 95,
+   "counted": true,
+   "I2_flag_rate_outside_0.03_0.6": false
+  },
+  {
+   "group": "finqa",
+   "n": 2294,
+   "n_hall": 196,
+   "rate": 0.08544027898866609,
+   "n_supported": 2098,
+   "counted": true,
+   "I2_flag_rate_outside_0.03_0.6": false
+  },
+  {
+   "group": "hagrid",
+   "n": 1318,
+   "n_hall": 211,
+   "rate": 0.16009104704097116,
+   "n_supported": 1107,
+   "counted": true,
+   "I2_flag_rate_outside_0.03_0.6": false
+  },
+  {
+   "group": "hotpotqa",
+   "n": 390,
+   "n_hall": 32,
+   "rate": 0.08205128205128205,
+   "n_supported": 358,
+   "counted": true,
+   "I2_flag_rate_outside_0.03_0.6": false
+  },
+  {
+   "group": "msmarco",
+   "n": 423,
+   "n_hall": 55,
+   "rate": 0.13002364066193853,
+   "n_supported": 368,
+   "counted": true,
+   "I2_flag_rate_outside_0.03_0.6": false
+  },
+  {
+   "group": "pubmedqa",
+   "n": 2450,
+   "n_hall": 725,
+   "rate": 0.29591836734693877,
+   "n_supported": 1725,
+   "counted": true,
+   "I2_flag_rate_outside_0.03_0.6": false
+  },
+  {
+   "group": "tatqa",
+   "n": 3338,
+   "n_hall": 116,
+   "rate": 0.0347513481126423,
+   "n_supported": 3222,
+   "counted": true,
+   "I2_flag_rate_outside_0.03_0.6": false
+  },
+  {
+   "group": "techqa",
+   "n": 314,
+   "n_hall": 131,
+   "rate": 0.4171974522292994,
+   "n_supported": 183,
+   "counted": true,
+   "I2_flag_rate_outside_0.03_0.6": false
+  }
+ ],
+ "between_share": 0.8607262527882683,
+ "metadata_auroc": {
+  "between_pairs": 0.7913896103602859,
+  "within_pairs": 0.5723024539752776,
+  "pooled": 0.7608765211245831
+ },
+ "step0_rule_outcome": "not decided by Step 0; detector scoring needed"
+}

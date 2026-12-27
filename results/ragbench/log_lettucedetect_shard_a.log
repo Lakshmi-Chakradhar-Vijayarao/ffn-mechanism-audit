@@ -1,0 +1,60 @@
+[{"stream_name":"stderr","time":34.160213747,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":42.704404358,"data":"\rLoading weights:   0%|          | 0/138 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 138/138 [00:00\u003c00:00, 2653.56it/s]\n"}
+,{"stream_name":"stdout","time":43.173455218,"data":"11:08:45 I1: scoring 30 fixed RAGTruth responses\n"}
+,{"stream_name":"stdout","time":47.688424822,"data":"11:08:49 I1 result {\"n\": 30, \"max_abs_diff\": 7.659196853637695e-06, \"mean_abs_diff\": 5.678273737430573e-07, \"spearman\": 1.0, \"n_truncated\": 0, \"pass\": true}\n"}
+,{"stream_name":"stdout","time":47.688476758,"data":"11:08:49 downloading covidqa\n"}
+,{"stream_name":"stdout","time":48.462532289,"data":"11:08:50 downloading cuad\n"}
+,{"stream_name":"stdout","time":49.247120984,"data":"11:08:51 downloading delucionqa\n"}
+,{"stream_name":"stdout","time":49.7294108,"data":"11:08:51 downloading emanual\n"}
+,{"stream_name":"stdout","time":50.178319399,"data":"11:08:52 downloading finqa\n"}
+,{"stream_name":"stdout","time":50.810489827,"data":"11:08:52 downloading hotpotqa\n"}
+,{"stream_name":"stdout","time":51.306360356,"data":"11:08:53 lettucedetect: 3756 rows, 0 already done (resume) device: cuda\n"}
+,{"stream_name":"stdout","time":57.292385345,"data":"11:08:59 covidqa: +100 rows in 6.0s (0.060 s/row); done 100/3756; ETA 3.6 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":63.560085875,"data":"11:09:05 covidqa: +100 rows in 6.3s (0.063 s/row); done 200/3756; ETA 3.6 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":66.453036593,"data":"11:09:08 covidqa: +46 rows in 2.9s (0.063 s/row); done 246/3756; ETA 3.6 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stderr","time":69.517353223,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (9088 \u003e 8192). Running this sequence through the model will result in indexing errors\n"}
+,{"stream_name":"stdout","time":137.443722029,"data":"11:10:19 cuad: +100 rows in 71.0s (0.710 s/row); done 346/3756; ETA 14.1 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":203.952353819,"data":"11:11:25 cuad: +100 rows in 66.5s (0.665 s/row); done 446/3756; ETA 18.9 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":275.412275125,"data":"11:12:37 cuad: +100 rows in 71.5s (0.715 s/row); done 546/3756; ETA 22.0 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":346.29136268,"data":"11:13:48 cuad: +100 rows in 70.9s (0.709 s/row); done 646/3756; ETA 23.7 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":415.70909734,"data":"11:14:57 cuad: +100 rows in 69.4s (0.694 s/row); done 746/3756; ETA 24.5 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":421.987640125,"data":"11:15:03 cuad: +10 rows in 6.3s (0.628 s/row); done 756/3756; ETA 24.5 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":436.26795772,"data":"11:15:18 delucionqa: +100 rows in 14.3s (0.143 s/row); done 856/3756; ETA 21.7 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":450.483728621,"data":"11:15:32 delucionqa: +84 rows in 14.2s (0.169 s/row); done 940/3756; ETA 19.9 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":459.967181566,"data":"11:15:41 emanual: +100 rows in 9.5s (0.095 s/row); done 1040/3756; ETA 17.8 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":463.417993651,"data":"11:15:45 emanual: +32 rows in 3.5s (0.108 s/row); done 1072/3756; ETA 17.2 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":475.834981806,"data":"11:15:57 finqa: +100 rows in 12.4s (0.124 s/row); done 1172/3756; ETA 15.6 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":488.912228463,"data":"11:16:10 finqa: +100 rows in 13.1s (0.131 s/row); done 1272/3756; ETA 14.2 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":501.611507786,"data":"11:16:23 finqa: +100 rows in 12.7s (0.127 s/row); done 1372/3756; ETA 13.0 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":514.328976326,"data":"11:16:36 finqa: +100 rows in 12.7s (0.127 s/row); done 1472/3756; ETA 12.0 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":527.002519774,"data":"11:16:48 finqa: +100 rows in 12.7s (0.127 s/row); done 1572/3756; ETA 11.0 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":539.334877768,"data":"11:17:01 finqa: +100 rows in 12.3s (0.123 s/row); done 1672/3756; ETA 10.1 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":551.801572769,"data":"11:17:13 finqa: +100 rows in 12.5s (0.125 s/row); done 1772/3756; ETA 9.3 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":563.449100743,"data":"11:17:25 finqa: +100 rows in 11.6s (0.116 s/row); done 1872/3756; ETA 8.6 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":576.141461942,"data":"11:17:38 finqa: +100 rows in 12.7s (0.127 s/row); done 1972/3756; ETA 7.9 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":588.934589315,"data":"11:17:50 finqa: +100 rows in 12.8s (0.128 s/row); done 2072/3756; ETA 7.3 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":600.855927311,"data":"11:18:02 finqa: +100 rows in 11.9s (0.119 s/row); done 2172/3756; ETA 6.7 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":614.292880873,"data":"11:18:16 finqa: +100 rows in 13.4s (0.134 s/row); done 2272/3756; ETA 6.1 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":627.361314618,"data":"11:18:29 finqa: +100 rows in 13.1s (0.131 s/row); done 2372/3756; ETA 5.6 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":641.46174309,"data":"11:18:43 finqa: +100 rows in 14.1s (0.141 s/row); done 2472/3756; ETA 5.1 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":655.05302878,"data":"11:18:57 finqa: +100 rows in 13.6s (0.136 s/row); done 2572/3756; ETA 4.6 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":668.770692501,"data":"11:19:10 finqa: +100 rows in 13.7s (0.137 s/row); done 2672/3756; ETA 4.2 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":681.465197144,"data":"11:19:23 finqa: +100 rows in 12.7s (0.127 s/row); done 2772/3756; ETA 3.7 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":694.946376262,"data":"11:19:36 finqa: +100 rows in 13.5s (0.135 s/row); done 2872/3756; ETA 3.3 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":707.515873024,"data":"11:19:49 finqa: +100 rows in 12.6s (0.126 s/row); done 2972/3756; ETA 2.9 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":721.064555625,"data":"11:20:03 finqa: +100 rows in 13.5s (0.135 s/row); done 3072/3756; ETA 2.5 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":734.111058507,"data":"11:20:16 finqa: +100 rows in 13.0s (0.130 s/row); done 3172/3756; ETA 2.1 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":747.631863069,"data":"11:20:29 finqa: +100 rows in 13.5s (0.135 s/row); done 3272/3756; ETA 1.7 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":759.906916865,"data":"11:20:41 finqa: +94 rows in 12.3s (0.131 s/row); done 3366/3756; ETA 1.4 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":766.425272473,"data":"11:20:48 hotpotqa: +100 rows in 6.5s (0.065 s/row); done 3466/3756; ETA 1.0 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":773.034765004,"data":"11:20:55 hotpotqa: +100 rows in 6.6s (0.066 s/row); done 3566/3756; ETA 0.6 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":779.555732115,"data":"11:21:01 hotpotqa: +100 rows in 6.5s (0.065 s/row); done 3666/3756; ETA 0.3 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":785.228324429,"data":"11:21:07 hotpotqa: +90 rows in 5.7s (0.063 s/row); done 3756/3756; ETA 0.0 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":785.274107792,"data":"11:21:07 wrote /kaggle/working/scores_lettucedetect_sharda.json | truncated 326 | errors 0\n"}
+,{"stream_name":"stderr","time":792.020334281,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":792.020365039,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":792.289848908,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":792.289870428,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":793.126770991,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":794.271438053,"data":"[NbConvertApp] Writing 555030 bytes to __results__.html\n"}
+]

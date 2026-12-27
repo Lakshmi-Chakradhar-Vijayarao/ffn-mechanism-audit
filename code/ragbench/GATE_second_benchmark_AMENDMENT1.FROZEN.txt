@@ -1,0 +1,1 @@
+Amendment 1 FROZEN 2026-12-27 14:41:40 IST sha256 0c863eafc53f7391a5cf4e1a13bdbc89309970681ca23ba16215ec282ce8f4b0 — before any RAGBench detector score

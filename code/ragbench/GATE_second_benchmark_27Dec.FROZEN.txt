@@ -1,0 +1,4 @@
+Gate SB FROZEN 2026-12-27 13:18:23 IST
+file: GATE_second_benchmark_27Dec.md
+sha256: c8e3c4a0b8cbbd929a446c14918073828dbd7c094379d25451ad50f8b5e8ea25
+Frozen before any Stage 0 / Step 0 computation. Amendments go in a separate AMENDMENT file; this file is not edited.

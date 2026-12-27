@@ -1,0 +1,106 @@
+[{"stream_name":"stderr","time":33.84604503,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":33.910080904,"data":"[transformers] You are using a model of type `HHEMv2Config` to instantiate a model of type `HHEMv2`. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.\n"}
+,{"stream_name":"stderr","time":41.891538616,"data":"\rLoading weights:   0%|          | 0/113 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 113/113 [00:00\u003c00:00, 2589.23it/s]\n"}
+,{"stream_name":"stdout","time":42.286375043,"data":"11:09:00 I1: scoring 30 fixed RAGTruth responses\n"}
+,{"stream_name":"stderr","time":42.309439166,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (1681 \u003e 512). Running this sequence through the model will result in indexing errors\n"}
+,{"stream_name":"stdout","time":48.103359536,"data":"11:09:05 I1 result {\"n\": 30, \"max_abs_diff\": 0.00023061037063598633, \"mean_abs_diff\": 1.3017592330773671e-05, \"spearman\": 1.0, \"n_truncated\": 0, \"pass\": true}\n"}
+,{"stream_name":"stdout","time":48.103589859,"data":"11:09:05 downloading expertqa\n"}
+,{"stream_name":"stdout","time":48.646594121,"data":"11:09:06 downloading hagrid\n"}
+,{"stream_name":"stdout","time":49.055857691,"data":"11:09:06 downloading msmarco\n"}
+,{"stream_name":"stdout","time":49.3989886,"data":"11:09:07 downloading pubmedqa\n"}
+,{"stream_name":"stdout","time":49.859786373,"data":"11:09:07 downloading tatqa\n"}
+,{"stream_name":"stdout","time":50.359855263,"data":"11:09:08 downloading techqa\n"}
+,{"stream_name":"stdout","time":50.770386552,"data":"11:09:08 hhem: 8046 rows, 0 already done (resume) device: cuda\n"}
+,{"stream_name":"stdout","time":81.132225024,"data":"11:09:39 expertqa: +100 rows in 30.4s (0.304 s/row); done 100/8046; ETA 40.2 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":117.211422076,"data":"11:10:15 expertqa: +100 rows in 36.1s (0.361 s/row); done 200/8046; ETA 43.4 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":118.561014906,"data":"11:10:16 expertqa: +3 rows in 1.3s (0.450 s/row); done 203/8046; ETA 43.7 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":126.565681309,"data":"11:10:24 hagrid: +100 rows in 8.0s (0.080 s/row); done 303/8046; ETA 32.3 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":133.635524002,"data":"11:10:31 hagrid: +100 rows in 7.1s (0.071 s/row); done 403/8046; ETA 26.2 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":143.189099418,"data":"11:10:41 hagrid: +100 rows in 9.6s (0.096 s/row); done 503/8046; ETA 23.1 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":150.183605804,"data":"11:10:48 hagrid: +100 rows in 7.0s (0.070 s/row); done 603/8046; ETA 20.5 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":158.36777413,"data":"11:10:56 hagrid: +100 rows in 8.2s (0.082 s/row); done 703/8046; ETA 18.7 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":166.906731853,"data":"11:11:04 hagrid: +100 rows in 8.5s (0.085 s/row); done 803/8046; ETA 17.5 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":174.468690937,"data":"11:11:12 hagrid: +100 rows in 7.6s (0.076 s/row); done 903/8046; ETA 16.3 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":180.916513946,"data":"11:11:18 hagrid: +100 rows in 6.4s (0.064 s/row); done 1003/8046; ETA 15.2 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":188.936260181,"data":"11:11:26 hagrid: +100 rows in 8.0s (0.080 s/row); done 1103/8046; ETA 14.5 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":198.887792962,"data":"11:11:36 hagrid: +100 rows in 10.0s (0.100 s/row); done 1203/8046; ETA 14.0 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":207.519925378,"data":"11:11:45 hagrid: +100 rows in 8.6s (0.086 s/row); done 1303/8046; ETA 13.5 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":214.545683488,"data":"11:11:52 hagrid: +100 rows in 7.0s (0.070 s/row); done 1403/8046; ETA 12.9 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":222.247889357,"data":"11:12:00 hagrid: +100 rows in 7.7s (0.077 s/row); done 1503/8046; ETA 12.4 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":224.236525468,"data":"11:12:02 hagrid: +18 rows in 2.0s (0.110 s/row); done 1521/8046; ETA 12.4 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":237.254557137,"data":"11:12:15 msmarco: +100 rows in 13.0s (0.130 s/row); done 1621/8046; ETA 12.3 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":250.733275006,"data":"11:12:28 msmarco: +100 rows in 13.5s (0.135 s/row); done 1721/8046; ETA 12.2 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":264.601987722,"data":"11:12:42 msmarco: +100 rows in 13.9s (0.139 s/row); done 1821/8046; ETA 12.2 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":277.224749863,"data":"11:12:55 msmarco: +100 rows in 12.6s (0.126 s/row); done 1921/8046; ETA 12.0 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":280.771732533,"data":"11:12:58 msmarco: +23 rows in 3.5s (0.154 s/row); done 1944/8046; ETA 12.0 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":287.598169257,"data":"11:13:05 pubmedqa: +100 rows in 6.8s (0.068 s/row); done 2044/8046; ETA 11.6 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":294.554589633,"data":"11:13:12 pubmedqa: +100 rows in 7.0s (0.070 s/row); done 2144/8046; ETA 11.2 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":301.599612956,"data":"11:13:19 pubmedqa: +100 rows in 7.0s (0.070 s/row); done 2244/8046; ETA 10.8 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":308.437078248,"data":"11:13:26 pubmedqa: +100 rows in 6.8s (0.068 s/row); done 2344/8046; ETA 10.4 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":315.708456662,"data":"11:13:33 pubmedqa: +100 rows in 7.3s (0.073 s/row); done 2444/8046; ETA 10.1 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":323.129551873,"data":"11:13:41 pubmedqa: +100 rows in 7.4s (0.074 s/row); done 2544/8046; ETA 9.8 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":329.990116284,"data":"11:13:47 pubmedqa: +100 rows in 6.9s (0.069 s/row); done 2644/8046; ETA 9.5 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":336.964009805,"data":"11:13:54 pubmedqa: +100 rows in 7.0s (0.070 s/row); done 2744/8046; ETA 9.2 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":343.745285663,"data":"11:14:01 pubmedqa: +100 rows in 6.8s (0.068 s/row); done 2844/8046; ETA 8.9 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":351.22915319,"data":"11:14:09 pubmedqa: +100 rows in 7.5s (0.075 s/row); done 2944/8046; ETA 8.7 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":358.117844389,"data":"11:14:15 pubmedqa: +100 rows in 6.9s (0.069 s/row); done 3044/8046; ETA 8.4 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":364.576433717,"data":"11:14:22 pubmedqa: +100 rows in 6.5s (0.065 s/row); done 3144/8046; ETA 8.2 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":373.419518695,"data":"11:14:31 pubmedqa: +100 rows in 8.8s (0.088 s/row); done 3244/8046; ETA 8.0 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":382.819434254,"data":"11:14:40 pubmedqa: +100 rows in 9.4s (0.094 s/row); done 3344/8046; ETA 7.8 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":392.220037178,"data":"11:14:50 pubmedqa: +100 rows in 9.4s (0.094 s/row); done 3444/8046; ETA 7.6 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":401.341391216,"data":"11:14:59 pubmedqa: +100 rows in 9.1s (0.091 s/row); done 3544/8046; ETA 7.4 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":411.075459217,"data":"11:15:08 pubmedqa: +100 rows in 9.7s (0.097 s/row); done 3644/8046; ETA 7.3 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":420.370134547,"data":"11:15:18 pubmedqa: +100 rows in 9.3s (0.093 s/row); done 3744/8046; ETA 7.1 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":429.681614708,"data":"11:15:27 pubmedqa: +100 rows in 9.3s (0.093 s/row); done 3844/8046; ETA 6.9 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":438.926871438,"data":"11:15:36 pubmedqa: +100 rows in 9.2s (0.092 s/row); done 3944/8046; ETA 6.7 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":447.92490275,"data":"11:15:45 pubmedqa: +100 rows in 9.0s (0.090 s/row); done 4044/8046; ETA 6.6 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":457.535201441,"data":"11:15:55 pubmedqa: +100 rows in 9.6s (0.096 s/row); done 4144/8046; ETA 6.4 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":466.99672841,"data":"11:16:04 pubmedqa: +100 rows in 9.5s (0.095 s/row); done 4244/8046; ETA 6.2 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":476.123566038,"data":"11:16:14 pubmedqa: +100 rows in 9.1s (0.091 s/row); done 4344/8046; ETA 6.0 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":480.540252827,"data":"11:16:18 pubmedqa: +50 rows in 4.4s (0.088 s/row); done 4394/8046; ETA 6.0 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":487.725986046,"data":"11:16:25 tatqa: +100 rows in 7.2s (0.072 s/row); done 4494/8046; ETA 5.8 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":494.913449005,"data":"11:16:32 tatqa: +100 rows in 7.2s (0.072 s/row); done 4594/8046; ETA 5.6 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":502.80847245,"data":"11:16:40 tatqa: +100 rows in 7.9s (0.079 s/row); done 4694/8046; ETA 5.4 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":510.370655414,"data":"11:16:48 tatqa: +100 rows in 7.6s (0.076 s/row); done 4794/8046; ETA 5.2 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":518.152305062,"data":"11:16:56 tatqa: +100 rows in 7.8s (0.078 s/row); done 4894/8046; ETA 5.0 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":525.190573642,"data":"11:17:03 tatqa: +100 rows in 7.0s (0.070 s/row); done 4994/8046; ETA 4.8 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":531.983082148,"data":"11:17:09 tatqa: +100 rows in 6.8s (0.068 s/row); done 5094/8046; ETA 4.6 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":539.697537942,"data":"11:17:17 tatqa: +100 rows in 7.7s (0.077 s/row); done 5194/8046; ETA 4.5 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":547.941455471,"data":"11:17:25 tatqa: +100 rows in 8.2s (0.082 s/row); done 5294/8046; ETA 4.3 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":555.160050929,"data":"11:17:33 tatqa: +100 rows in 7.2s (0.072 s/row); done 5394/8046; ETA 4.1 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":561.587872213,"data":"11:17:39 tatqa: +100 rows in 6.4s (0.064 s/row); done 5494/8046; ETA 4.0 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":569.151843935,"data":"11:17:47 tatqa: +100 rows in 7.6s (0.076 s/row); done 5594/8046; ETA 3.8 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":576.800944209,"data":"11:17:54 tatqa: +100 rows in 7.6s (0.076 s/row); done 5694/8046; ETA 3.6 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":584.420586578,"data":"11:18:02 tatqa: +100 rows in 7.6s (0.076 s/row); done 5794/8046; ETA 3.5 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":591.146766521,"data":"11:18:09 tatqa: +100 rows in 6.7s (0.067 s/row); done 5894/8046; ETA 3.3 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":598.625144629,"data":"11:18:16 tatqa: +100 rows in 7.5s (0.075 s/row); done 5994/8046; ETA 3.1 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":606.193090255,"data":"11:18:24 tatqa: +100 rows in 7.6s (0.076 s/row); done 6094/8046; ETA 3.0 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":613.746902942,"data":"11:18:31 tatqa: +100 rows in 7.6s (0.076 s/row); done 6194/8046; ETA 2.8 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":621.774380604,"data":"11:18:39 tatqa: +100 rows in 8.0s (0.080 s/row); done 6294/8046; ETA 2.6 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":630.404862154,"data":"11:18:48 tatqa: +100 rows in 8.6s (0.086 s/row); done 6394/8046; ETA 2.5 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":638.683431676,"data":"11:18:56 tatqa: +100 rows in 8.3s (0.083 s/row); done 6494/8046; ETA 2.3 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":646.47596674,"data":"11:19:04 tatqa: +100 rows in 7.8s (0.078 s/row); done 6594/8046; ETA 2.2 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":653.743738949,"data":"11:19:11 tatqa: +100 rows in 7.3s (0.073 s/row); done 6694/8046; ETA 2.0 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":661.667767685,"data":"11:19:19 tatqa: +100 rows in 7.9s (0.079 s/row); done 6794/8046; ETA 1.9 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":670.760028059,"data":"11:19:28 tatqa: +100 rows in 9.1s (0.091 s/row); done 6894/8046; ETA 1.7 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":678.949533606,"data":"11:19:36 tatqa: +100 rows in 8.2s (0.082 s/row); done 6994/8046; ETA 1.6 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":686.70084997,"data":"11:19:44 tatqa: +100 rows in 7.8s (0.078 s/row); done 7094/8046; ETA 1.4 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":693.803596483,"data":"11:19:51 tatqa: +100 rows in 7.1s (0.071 s/row); done 7194/8046; ETA 1.3 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":701.992431023,"data":"11:19:59 tatqa: +100 rows in 8.2s (0.082 s/row); done 7294/8046; ETA 1.1 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":710.074818264,"data":"11:20:07 tatqa: +100 rows in 8.1s (0.081 s/row); done 7394/8046; ETA 1.0 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":717.701585972,"data":"11:20:15 tatqa: +100 rows in 7.6s (0.076 s/row); done 7494/8046; ETA 0.8 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":725.764641238,"data":"11:20:23 tatqa: +100 rows in 8.1s (0.081 s/row); done 7594/8046; ETA 0.7 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":733.53863171,"data":"11:20:31 tatqa: +100 rows in 7.8s (0.078 s/row); done 7694/8046; ETA 0.5 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":737.254036389,"data":"11:20:35 tatqa: +38 rows in 3.7s (0.098 s/row); done 7732/8046; ETA 0.5 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":817.489241319,"data":"11:21:55 techqa: +100 rows in 80.2s (0.802 s/row); done 7832/8046; ETA 0.3 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":900.774325629,"data":"11:23:18 techqa: +100 rows in 83.3s (0.833 s/row); done 7932/8046; ETA 0.2 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":981.011257932,"data":"11:24:38 techqa: +100 rows in 80.2s (0.802 s/row); done 8032/8046; ETA 0.0 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":992.26279783,"data":"11:24:50 techqa: +14 rows in 11.3s (0.804 s/row); done 8046/8046; ETA 0.0 min (overall mean rate, subsets differ in length)\n"}
+,{"stream_name":"stdout","time":992.346465114,"data":"11:24:50 wrote /kaggle/working/scores_hhem_shardb.json | truncated 261 | errors 0\n"}
+,{"stream_name":"stderr","time":998.550712579,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":998.550744001,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":998.818916306,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":998.818943792,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":999.635182291,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1000.765874105,"data":"[NbConvertApp] Writing 561942 bytes to __results__.html\n"}
+]
