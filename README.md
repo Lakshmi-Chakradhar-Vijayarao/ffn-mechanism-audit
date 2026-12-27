@@ -3,13 +3,15 @@
 Code, cached results and paper source for *When a Patching Null Is Not
 Evidence: A Closed-Book Case Study and a Validity Checklist for Activation
 Patching* (preprint, December 2026,
-[doi:10.5281/zenodo.25340590](https://doi.org/10.5281/zenodo.25340590)).
+[doi:10.5281/zenodo.25340589](https://doi.org/10.5281/zenodo.25340589), all versions).
 Earlier title: "Uninterpretable Nulls in Interpretability Intervention Studies".
 
-This repository also holds the release-based audit code for *Auditing ReDeEP
-from Its Release* (preprint, December 2026,
-[doi:10.5281/zenodo.25340473](https://doi.org/10.5281/zenodo.25340473)), in
-`code/redeep_heldout_audit/`, `code/redeep_13b/` and `code/extension/`.
+This repository also holds the code and outputs for *What RAG Hallucination
+Detectors Add Beyond Task Metadata: Six Detectors under One Audit* (preprint,
+December 2026, [doi:10.5281/zenodo.25340472](https://doi.org/10.5281/zenodo.25340472),
+all versions; version 1 was titled *Auditing ReDeEP from Its Release*), in
+`code/redeep_heldout_audit/`, `code/redeep_13b/`, `code/extension/`,
+`code/figures/` and the matching folders under `results/`.
 
 The paper's thesis is methodological. It reports that a closed-book test of an
 FFN-vs-Attention hallucination asymmetry (analogous to ReDeEP's RAG-scoped
